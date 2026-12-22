@@ -23,7 +23,7 @@ PANELS = [
     ("Communication", "Communication", "#009E73", "responds, claims, answers"),
     ("Products_of_cognition", "Products of cognition", "#E69F00", "capability, ability, judgment"),
     ("Human_role_analogy", "Human role analogy", "#56B4E9", "author, assistant, judge"),
-    ("Names_and_pronouns", "Names and pronouns", "#8C8C8C", "FAILED AUDIT — excluded"),
+    ("Names_and_pronouns", "Names and pronouns", "#8C8C8C", "excluded after validation"),
     ("Biological_metaphors", "Biological metaphors", "#D55E00", "neural, hallucinate, evolve"),
     ("Emotion", "Emotion", "#A0522D", "struggle, feel, suffer"),
 ]

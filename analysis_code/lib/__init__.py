@@ -3,8 +3,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 OPENALEX_JSON = ROOT / "openalex_data" / "openalex_dh_works.json"
-FULLTEXT_DIR = ROOT / "post_2022_fulltext" / "text"
-FULLTEXT_MANIFEST = ROOT / "post_2022_fulltext" / "manifest.json"
+# Full-text retrieval lives in openalex_dh_fulltext/ (the legacy
+# post_2022_fulltext/ folder no longer exists; notebook 02 already used this).
+FULLTEXT_DIR = ROOT / "openalex_dh_fulltext" / "text"
+FULLTEXT_MANIFEST = ROOT / "openalex_dh_fulltext" / "manifest.json"
 OUTPUTS = ROOT / "outputs"
 OUT_MACRO = OUTPUTS / "macro"
 OUT_CLEAN = OUTPUTS / "clean"

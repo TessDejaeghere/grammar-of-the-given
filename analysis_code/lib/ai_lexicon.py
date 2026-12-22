@@ -51,6 +51,30 @@ if TYPE_CHECKING:  # pragma: no cover
 
 
 # ---------------------------------------------------------------------------
+# Disambiguation (December 2026). Matching is case-insensitive, so model names
+# that are also ordinary words or personal names ("palm leaf", "in flux",
+# "Claude Monet", "Bart", Italian/French "ai", the initials "A. I.") used to be
+# counted as AI terms. Such names are now matched in their own spelling, and the
+# most ambiguous ones only if model vocabulary occurs within 150 characters.
+# The variable-length lookbehind needs the ``regex`` module (not ``re``).
+# ---------------------------------------------------------------------------
+_CUE = (r"(?:\b(?:Chat)?GPT|\b[MSV]?LLMs?\b|\bVLMs?\b|language\s+models?|\bLLaMA|(?-i:BERT)|"
+        r"\bMi[sx]tral|\bQwen|\bDeep[\s-]?Seek|\bGemini\b|\bAnthropic|\bOpenAI|\bDeepMind|"
+        r"\bDALL|\bMidjourney|\bStable\s+Diffusion|\bgenerative|\bGen[\s-]?AI\b|\bchatbots?\b|"
+        r"\btransformers?\b|\bfine[\s-]?tun|\bpre[\s-]?trained|\bprompt(?:s|ed|ing)?\b|"
+        r"\bzero[\s-]shot|\bfew[\s-]shot|\bopen[\s-]weights?\b|\bHugging\s?Face|"
+        r"(?-i:\bAI\b)|\bartificial\s+intelligence)")
+_CUED = rf"(?:(?=[\s\S]{{0,150}}?{_CUE})|(?<={_CUE}[\s\S]{{0,150}}))"
+# Not the first name of a person: no initial or capitalised word follows,
+# unless that word is itself product vocabulary.
+_NOT_FIRST_NAME = (r"(?!\s+(?-i:[A-Z]\.|(?!(?:Code|Opus|Sonnet|Haiku|Fable|Mythos|Instant|Desktop|Cowork|"
+                   r"Pro|Max|Chat|Large|Gemini|Mistral|Llama|Qwen|Deep[Ss]eek|Anthropic|Google|Meta|"
+                   r"Nano|Flash|Vision|This|The|In|We|It|For|And|As)\b)[A-Z][\w\u2019'-]*[a-z]))"
+                   r"(?!\s+(?:de|du|des|le|la|d['\u2019]|von|van)\b)")
+_CLAUDE_SURNAMES = r"(?:Strauss|Shannon|Monet|Lorrain|Bremond|Diebolt|Gardin|Cahun|Rilly|Cheynet|Grunspan)"
+
+
+# ---------------------------------------------------------------------------
 # Grouped regex patterns. ORDER MATTERS: most-specific groups FIRST.
 # ---------------------------------------------------------------------------
 AI_GROUPS: dict[str, list[str]] = {
@@ -74,9 +98,9 @@ AI_GROUPS: dict[str, list[str]] = {
         r"\bDALLE\b",
         r"\bMidjourney\b",
         r"\bStable\s+Diffusion(?:\s+(?:XL|[0-9](?:\.[0-9])?))?\b",
-        r"\bImagen\b",
-        r"\bFlux(?:\.[0-9])?\b",
-        r"\bSora\b",
+        rf"\b(?-i:Imagen)\b{_CUED}",
+        r"\b(?:Flux\.[0-9]|(?-i:FLUX)(?=[\s-]?(?:dev|pro|schnell|[0-9])))\b",
+        rf"\b(?-i:Sora)\b{_CUED}",
     ],
 
     # ---- named decoder-only LLMs (model families incl. numeric variants) ----
@@ -84,12 +108,16 @@ AI_GROUPS: dict[str, list[str]] = {
         # OpenAI: GPT, GPT-2..5, GPT-3.5, GPT-4o, ChatGPT, ChatGPT-4
         r"\b(?:Chat)?GPT(?:[-\s]?[0-9]+(?:\.[0-9]+)?[a-zA-Z]*)?\b",
         # Anthropic
-        r"\bClaude(?:[-\s]?[0-9](?:\.[0-9])?)?(?:\s+(?:Opus|Sonnet|Haiku))?\b",
+        r"\bClaude(?:[-\s]?[0-9](?:\.[0-9])?\b(?:\s+(?:Opus|Sonnet|Haiku))?|\s+(?:Opus|Sonnet|Haiku))\b",
+        r"\bclaude(?=[-_\s](?:opus|sonnet|haiku|fable|code|instant)\b)",
+        rf"\b(?-i:Claude)\b{_NOT_FIRST_NAME}(?<!\b(?:Jean|Marie|Pierre|Anne|Paul|Henri|Louis|Fran\u00e7ois)[-\s]Claude)"
+        rf"(?<!{_CLAUDE_SURNAMES},?\s+Claude)",
         # Google
-        r"\bGemini(?:[-\s]?[0-9](?:\.[0-9])?)?(?:\s+(?:Pro|Flash|Ultra|Nano))?\b",
-        r"\bBard\b",
-        r"\bPaLM[-\s]?[0-9]*\b",
-        r"\bGemma[-\s]?[0-9]*\b",
+        r"\b(?-i:Gemini|GEMINI|gemini(?=[-\s]?[0-9]))(?:[-\s]?[0-9](?:\.[0-9])?)?(?:\s+(?:Pro|Flash|Ultra|Nano))?\b",
+        rf"(?<!\bthe\s)\b(?-i:Bard)\b(?!\s+College|['\u2019]s)" + _CUED,
+        r"\b(?-i:PaLM)(?:[-\s]?[0-9])?\b",
+        r"\bGemma[-\s]?[1-4]\b",
+        rf"\b(?-i:Gemma|gemma)\b{_NOT_FIRST_NAME}{_CUED}",
         # Meta
         r"\b(?:LLa?MA|Llama)[-\s]?[0-9]*\b",
         # Mistral / Mixtral (incl. Mixtral-8x7B)
@@ -97,33 +125,38 @@ AI_GROUPS: dict[str, list[str]] = {
         # Microsoft / GitHub
         r"\bGitHub\s+Copilot\b",
         r"\bCopilot\b",
-        r"\bPhi[-\s]?[0-9]*\b",
+        r"\b(?-i:Phi)[-\s]?[1-4](?:\.[0-9])?\b",
+        rf"\b(?-i:Phi)\b(?!\s+(?:coefficient|value)){_CUED}",
         # xAI
         r"\bGrok(?:[-\s]?[0-9]+)?\b",
         # Cohere
-        r"\bCommand\s+(?:R(?:\+)?|A)\b",
-        r"\bAya(?:[-\s]?(?:Expanse|[0-9]+[Bb]?))?\b",
+        rf"\b(?-i:Command\s+(?:R\+?|A))(?!\w){_CUED}",
+        r"\bAya[-\s]?(?:Expanse|23)\b",
+        rf"\b(?-i:Aya)\b{_NOT_FIRST_NAME}{_CUED}",
         r"\bTiny[-\s]?Aya\b",
         # DeepSeek
         r"\bDeep[\s-]?Seek(?:[-\s]?(?:V[0-9]+|R[0-9]+|Coder|Chat))?\b",
         # TII
-        r"\bFalcon(?:[-\s]?[0-9]+[Bb]?)?\b",
+        rf"\b(?-i:Falcon|falcon(?=-[0-9]))(?:[-\s]?[0-9]+[Bb]?)?\b{_CUED}",
         # Z.AI
-        r"\bGLM(?:[-\s]?[0-9]+(?:\.[0-9]+)?[Bb]?)?\b",
+        r"\bGLM-?[45](?:\.[0-9])?(?![0-9.]*[0-9])",
+        rf"(?<!\()\b(?-i:GLM)\b(?!\s*[\d(]){_CUED}(?![\s\S]{{0,60}}(?:regression|estimation|linear))",
         # IBM
-        r"\bGranite(?:[-\s]?[0-9]+[Bb]?)?\b",
+        rf"\b(?-i:Granite)(?:[-\s]?[0-9]+[Bb]?)?\b{_CUED}",
         # Moonshot AI
-        r"\bKimi(?:[-\s]?(?:K[0-9]+|VL|Chat))?\b",
+        r"\b(?-i:Kimi|KIMI)(?:[-\s]?(?:K[0-9]+|VL|Chat))?\b",
         # MiniMax
-        r"\bMiniMax(?:[-\s]?(?:Text|M[0-9]+))?\b",
+        r"\b(?-i:MiniMax)(?:[-\s]?(?:Text|M[0-9]+))?\b",
         # NVIDIA
         r"\bNemotron(?:[-\s]?[0-9]+[Bb]?)?\b",
         # Alibaba
         r"\bQwen[-\s]?[0-9]*(?:\.[0-9]+)?(?:[-\s]?(?:VL|Coder|Chat))?\b",
         # 01.AI
-        r"\bYi[-\s]?[0-9]+[Bb]?\b",
+        r"\b(?-i:Yi)[-\s]?(?:1\.5[-\s]?)?[0-9]+[Bb]\b",
         # AllenAI
-        r"\bOLMo[-\s]?[0-9]*\b",
+        r"\b(?-i:OLMo)[-\s]?[0-9]*\b",
+        r"\bOLMo[-\s]?[1-3]\b",
+        rf"\b(?-i:Olmo)\b{_NOT_FIRST_NAME}{_CUED}",
         r"\bAllenAI\b",
     ],
 
@@ -133,15 +166,19 @@ AI_GROUPS: dict[str, list[str]] = {
         # XLM-RoBERTa, CamemBERT, FlauBERT, SciBERT, BioBERT, ...
         # NOTE: "BERT" is case-sensitive (via (?-i:BERT)) to avoid matching
         # the proper names "Robert", "Hubert", "Lambert", "Norbert", etc.
-        r"\b[A-Za-z]*(?-i:BERT)a?\b",
-        r"\bELECTRA\b",
+        # Capitalised personal names (ROBERT, LIBERT, ...) are excluded, as is
+        # ALBERT directly followed by a capitalised surname or an initial.
+        r"\b(?!(?-i:RO|LI|ECK|HU|LAM|GIL|NOR|HER|HERI|EG|DAGO|ADAL|IL|CUTH|WIL|ENGEL|COL|SCHU|HUM|GUI|AU|AL)(?-i:BERTA?)\b)[A-Za-z]*(?-i:BERT)a?\b",
+        r"\b(?-i:ALBERT)\b(?!\s+(?-i:[A-Z]\.|[A-Z\u00c0-\u00de]{3,}))",
+        r"\b(?-i:ELECTRA)\b",
         r"\bXLNet\b",
         r"\bXLM[-\s]?R\b",
         # T5 family: T5, mT5, FLAN-T5, ByT5
-        r"\b(?:m|FLAN[-\s]?|By)?T5\b",
+        r"\b(?:m|FLAN[-\s]?|By)T5\b",
+        rf"\bT5\b(?!\.[0-9]){_CUED}",
         # BART family: BART, mBART
-        r"\bm?BART\b",
-        r"\bPegasus\b",
+        r"\b(?-i:m?BART)\b",
+        rf"\b(?-i:PEGASUS|Pegasus)\b{_CUED}",
     ],
 
     # ---- generative AI (must precede general_ai so "generative AI" wins) ----
@@ -164,10 +201,17 @@ AI_GROUPS: dict[str, list[str]] = {
 
     # ---- general AI (catches only what nothing more specific consumed) ----
     "general_ai": [
-        r"\bAI\b",
-        r"\bA\.\s?I\.",
+        r"(?<!\w\.)\b(?-i:AI)\b",
+        # "Ai"/"ai" only as the first part of an English compound ("Ai-driven", "ai literacy")
+        r"(?<![\w./-])(?-i:[Aa]i)(?=\s?-\s?(?:driven|assisted|based|generated|powered|enabled|enhanced|supported|"
+        r"mediated|related|augmented|facilitated)\b|\s+(?:literacy|tools?|systems?|models?|ethics|technolog(?:y|ies)|"
+        r"applications?|algorithms?|assistants?|research|development)\b)",
+        # "A.I." but not a person's initials
+        rf"(?-i:\bA\.I\.)(?!\s*(?-i:[A-Z])\.)(?<![\w,.]\s?A\.I\.){_CUED}",
+        r"(?-i:\bA\.\s?I\.)(?=\s+(?-i:[a-z]{2,}))",
+        r"(?-i:\bA\.\s?I\.)(?<=\b(?:an?|the|how|using|when|with|have|is|and)\s+A\.\s?I\.)(?!\s*(?-i:[A-Z][a-z]+)\s*[\[,(\u2019'])",
         r"\bartificial\s+(?:general\s+)?intelligence\b",
-        r"\bAGI\b",
+        r"\b(?-i:AGI)\b",
         r"\bfoundation\s+models?\b",
     ],
 }

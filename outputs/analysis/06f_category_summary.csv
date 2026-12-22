@@ -1,9 +1,9 @@
 category,n_sentences,share,presupposed_n,asserted_n,negated_share,attributed_share
-Cognizer,393,0.018,393,356,0.094,0.066
-Agent,286,0.0131,286,250,0.126,0.077
-Communication,242,0.0111,242,217,0.103,0.017
-Products_of_cognition,204,0.0094,204,188,0.078,0.049
-Human_role_analogy,159,0.0073,159,146,0.082,0.05
-Names_and_pronouns,65,0.003,65,55,0.154,0.015
-Biological_metaphors,54,0.0025,54,47,0.13,0.056
-Emotion,45,0.0021,45,41,0.089,0.133
+Cognizer,1231,0.0221,1231,1141,0.073,0.043
+Agent,926,0.0166,926,834,0.099,0.071
+Communication,722,0.0129,722,647,0.104,0.05
+Products_of_cognition,443,0.0079,443,409,0.077,0.059
+Human_role_analogy,212,0.0038,212,198,0.066,0.028
+Biological_metaphors,209,0.0037,209,192,0.081,0.024
+Names_and_pronouns,106,0.0019,106,100,0.057,0.075
+Emotion,73,0.0013,73,64,0.123,0.11

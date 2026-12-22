@@ -47,6 +47,8 @@ print("ai corpus size:", len(ai_ids))
     ("md", "## 2. Collect sentences-of-interest with the blank pipeline"),
     ("code", """splitter = spacy.blank("en")
 splitter.add_pipe("sentencizer")
+# The blank sentencizer pipeline needs no parser memory; some texts exceed 1M chars.
+splitter.max_length = 5_000_000
 ai_m = build_phrase_matcher(splitter, label="AI")
 hu_m, co_m = build_actor_matchers(splitter)
 
@@ -96,9 +98,32 @@ texts = sent_df["text"].tolist()
 work_ids = sent_df["work_id"].tolist()
 
 BATCH = 32
+
+# Optional parse cache. Each sentence is parsed on its own, so a
+# sentence with identical text gets an identical trf parse (checked on 2,004
+# sentences: 0 differing tokens). Cache dirs hold per-work DocBins from
+# an earlier run (e.g. its outputs/parsed/docs);
+# only sentences not found there are parsed.
+# Set DH_PARSE_CACHE (os.pathsep-separated dirs) or list dirs in ROOT/.parse_cache.
+import os
+_cache_cfg = os.environ.get("DH_PARSE_CACHE", "")
+if not _cache_cfg and (ROOT / ".parse_cache").exists():
+    _cache_cfg = os.pathsep.join(l.strip() for l in (ROOT / ".parse_cache").read_text().splitlines() if l.strip())
+cache: dict = {}
+needed = set(texts)
+for _d in [Path(x) for x in _cache_cfg.split(os.pathsep) if x]:
+    for _f in tqdm(sorted(_d.glob("*.spacy")), desc=f"cache {_d.name}"):
+        for _doc in DocBin().from_disk(_f).get_docs(nlp.vocab):
+            if _doc.text in needed and _doc.text not in cache:
+                cache[_doc.text] = _doc
+todo = [t for t in dict.fromkeys(texts) if t not in cache]
+print(f"sentences: {len(texts)}  unique: {len(needed)}  from cache: {len(needed) - len(todo)}  to parse: {len(todo)}")
+for _t, _doc in zip(todo, tqdm(nlp.pipe(todo, batch_size=BATCH), total=len(todo), desc="parse new")):
+    cache[_t] = _doc
+
 for sent_idx, (doc, work_id) in enumerate(tqdm(
-    zip(nlp.pipe(texts, batch_size=BATCH), work_ids),
-    total=len(texts), desc="parse"
+    zip((cache[t] for t in texts), work_ids),
+    total=len(texts), desc="extract"
 )):
     docbins_by_work[work_id].add(doc)
 

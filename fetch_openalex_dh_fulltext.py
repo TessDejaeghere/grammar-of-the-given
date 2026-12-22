@@ -132,6 +132,7 @@ def process_one(
     keep_pdf: bool,
     timeout: float,
     overwrite: bool,
+    no_mirror: bool = False,
 ) -> Result:
     t0 = time.time()
     short = work_short_id(work)
@@ -150,6 +151,11 @@ def process_one(
     if not urls:
         return Result(short, "no_pdf_url", elapsed_s=time.time() - t0)
 
+    if no_mirror:
+        urls = [u for u in urls if OPENALEX_CONTENT_HOST not in u]
+        if not urls:
+            return Result(short, "no_pdf_url", error="mirror only (skipped: --no-mirror)",
+                          elapsed_s=time.time() - t0)
     last_err: str | None = None
     last_code: int | None = None
     pdf_bytes: bytes | None = None
@@ -238,6 +244,11 @@ def main() -> int:
     parser.add_argument(
         "--prefer-publisher", action="store_true",
         help="Try best_oa_location.pdf_url before the OpenAlex content mirror.",
+    )
+    parser.add_argument(
+        "--no-mirror", action="store_true",
+        help="Never call the OpenAlex content mirror (costs credits); use only "
+             "free publisher/repository links.",
     )
     parser.add_argument(
         "--overwrite", action="store_true",
@@ -359,6 +370,7 @@ def main() -> int:
                 not args.no_keep_pdf,
                 args.timeout,
                 args.overwrite,
+                args.no_mirror,
             ): w
             for w in targets
         }

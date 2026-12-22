@@ -126,7 +126,7 @@ save(fig, "fig02_ai_terms_per_1000.png")
 
 # ---------------------------------------------------------------- fig03
 from lib.ai_lexicon import AI_GROUPS
-import re as _re
+import regex as _re
 
 wm = pd.read_parquet(MACRO / "works_metadata_filtered.parquet")
 wm = wm[wm["publication_year"].between(2018, 2026)].dropna(subset=["abstract"])

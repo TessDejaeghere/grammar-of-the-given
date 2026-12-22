@@ -45,6 +45,7 @@ shared = piv[UMBRELLA].notna() & piv[NAMED].notna()
 gov = piv.index.isin(GOVERNANCE)
 
 lim_lo = min(floor_x, floor_y) - 0.4
+x_lo = lim_lo - 0.6  # room for the governance labels left of the wall
 lim_hi = max(x.max(), y.max()) + 0.5
 
 plt.rcParams.update({"font.family": "DejaVu Sans"})
@@ -56,9 +57,9 @@ ax.grid(True, color="#e8e8e4", lw=0.8, zorder=0)
 ax.set_axisbelow(True)
 
 # tinted register zones either side of the diagonal
-tri = np.array([lim_lo, lim_hi])
+tri = np.array([x_lo, lim_hi])
 ax.fill_between(tri, tri, lim_hi, color=C_UMB, alpha=0.045, zorder=0)
-ax.fill_between(tri, lim_lo, tri, color=C_NAM, alpha=0.045, zorder=0)
+ax.fill_between(tri, x_lo, tri, color=C_NAM, alpha=0.045, zorder=0)
 
 sizes = 10 + 3.6 * np.sqrt(piv["freq"])
 
@@ -74,12 +75,12 @@ ax.scatter(x[gov], y[gov], s=sizes[gov] + 40, marker="D",
            facecolors=C_GOV, edgecolors="white", linewidths=1.1, zorder=4,
            label="governance vocabulary")
 
-ax.plot([lim_lo, lim_hi], [lim_lo, lim_hi], ls=(0, (6, 4)), c="#b5b5b0", lw=1.2, zorder=1)
+ax.plot([x_lo, lim_hi], [x_lo, lim_hi], ls=(0, (6, 4)), c="#b5b5b0", lw=1.2, zorder=1)
 ax.text(lim_hi - 0.55, lim_hi - 0.9, "equal attraction", rotation=45,
         color="#9a9a94", fontsize=9.5, ha="center")
 
-ax.text(lim_lo + 0.15, lim_hi - 0.25, "not a named-system collocate →",
-        rotation=90, fontsize=9, color=C_GREY, va="top")
+ax.text(floor_x - 0.12, lim_hi - 1.0, "not a named-system collocate →",
+        rotation=90, fontsize=9, color=C_GREY, va="top", ha="center")
 ax.text(lim_lo + 2.0, lim_lo + 0.12, "← not an umbrella collocate",
         fontsize=9, color=C_GREY, ha="left")
 
@@ -87,16 +88,18 @@ ax.text(lim_lo + 2.0, lim_lo + 0.12, "← not an umbrella collocate",
 def stacked_column(names, colour, x_off, min_gap=0.36, fontsize=9.5):
     """Label wall-pinned points as an evenly spaced column with leader lines."""
     prev_ty = None
+    anns = []
     for py, name in sorted(((y[n], n) for n in names), reverse=True):
         ty = py if prev_ty is None else min(py, prev_ty - min_gap)
         prev_ty = ty
-        ax.annotate(name, (x[name] + 0.07, py), xytext=(x[name] + x_off, ty),
-                    fontsize=fontsize, ha="left", va="center", style="italic",
+        anns.append(ax.annotate(name, (x[name] - 0.07, py), xytext=(x[name] + x_off, ty),
+                    fontsize=fontsize, ha="right", va="center", style="italic",
                     color=colour, zorder=6,
                     bbox=dict(boxstyle="round,pad=0.15", fc="white",
                               ec=colour, lw=0.5, alpha=0.9),
                     arrowprops=dict(arrowstyle="-", color=colour, lw=0.7,
-                                    shrinkA=0, shrinkB=1))
+                                    shrinkA=0, shrinkB=1)))
+    return anns
 
 
 # label selection
@@ -107,26 +110,31 @@ interior = (set(lab.nlargest(12).index) | set(lab.nsmallest(12).index) | set(fre
 interior -= {"artificial", "literature", "development", "drive"}
 
 # wall column: governance (green)
-stacked_column(piv.index[gov], C_GOV, x_off=0.85)
+gov_labels = stacked_column(piv.index[gov], C_GOV, x_off=-0.35)
 
-# bottom wall: named-only collocates, staggered labels below their points
-for i, name in enumerate(sorted(floor_nam, key=lambda n: x[n])):
-    dy = -0.28 - 0.30 * (i % 3)
-    ax.annotate(name, (x[name], y[name]), xytext=(x[name], y[name] + dy),
+# bottom wall: named-only collocates, labels spread sideways so they never overlap
+names = sorted(floor_nam, key=lambda n: x[n])
+step = 0.8
+start = min(x[names].mean() - step * (len(names) - 1) / 2,
+            lim_hi - 0.5 - step * (len(names) - 1))
+for i, name in enumerate(names):
+    ax.annotate(name, (x[name], y[name]), xytext=(start + i * step, y[name] - 0.5),
                 fontsize=9, ha="center", va="top", style="italic", color="#555555",
-                bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.8),
                 arrowprops=dict(arrowstyle="-", color=C_GREY, lw=0.6,
                                 shrinkA=0, shrinkB=1),
                 zorder=5)
 
 # interior labels: let adjustText resolve overlaps
+ax.set_xlim(x_lo, lim_hi)
+ax.set_ylim(lim_lo - 0.55, lim_hi)
+ax.set_aspect("equal")
 texts = [
     ax.text(x[n], y[n], n, fontsize=9.5, style="italic", color="#2f2f2f", zorder=5)
     for n in interior if x[n] > floor_x + 0.3 and y[n] > floor_y + 0.3
 ]
 adjust_text(
     texts, x=x[shared].to_numpy(), y=y[shared].to_numpy(), ax=ax,
-    expand=(1.25, 1.45), force_text=(0.3, 0.6),
+    objects=gov_labels, expand=(1.25, 1.45), force_text=(0.3, 0.6),
     arrowprops=dict(arrowstyle="-", color="#c0c0ba", lw=0.6),
 )
 
@@ -137,8 +145,8 @@ cbar.set_label("skew (log-Dice difference)   ← named systems side   ·   umbre
 ax.set_xlabel("attraction to named systems (log-Dice)", fontsize=12)
 ax.set_ylabel("attraction to umbrella \"AI\" (log-Dice)", fontsize=12)
 ax.legend(loc="upper left", frameon=False, fontsize=10.5, borderaxespad=1.2)
-ax.set_xlim(lim_lo, lim_hi)
-ax.set_ylim(lim_lo - 0.45, lim_hi)
+ax.set_xlim(x_lo, lim_hi)
+ax.set_ylim(lim_lo - 0.55, lim_hi)
 ax.set_aspect("equal")
 fig.tight_layout()
 OUT.parent.mkdir(parents=True, exist_ok=True)

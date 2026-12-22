@@ -68,6 +68,12 @@ base = base[base["has_txt"]].copy()
 """),
     ("code", """# Strict year filter
 base = base[base["publication_year"] >= 2022].copy()
+
+# Zenodo is dropped here too, as in the abstract corpus (notebook 01): since autumn 2026
+# OpenAlex assigns many self-deposited reports and project documents there to DH.
+_zen = base["venue"].fillna("").str.contains("Zenodo")
+print("dropped Zenodo:", int(_zen.sum()))
+base = base[~_zen].copy()
 print("post-2022 with txt:", len(base))
 base["publication_year"].value_counts().sort_index()
 """),

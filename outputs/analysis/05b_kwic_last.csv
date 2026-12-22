@@ -1,96 +1,415 @@
 work_id,match,offset,publication_year,venue,primary_field
-W4405846591,use of AI,198632,2024,University of Michigan Press eBooks,Arts and Humanities
-W4399748412,use of AI,468,2024,,Arts and Humanities
-W4399748412,use of AI,244901,2024,,Arts and Humanities
-W4414012543,integration of AI,2686,2025,Online Journal of Applied Knowledge Management,Arts and Humanities
-W4362583436,use of ChatGPT,47645,2023,Basel Media Culture and Cultural Techniques Working Papers,Arts and Humanities
-W4413121357,use of AI,4258,2025,Humanities,Arts and Humanities
-W4413121357,use of LLMs,4538,2025,Humanities,Arts and Humanities
-W4413121357,use of AI,44754,2025,Humanities,Arts and Humanities
-W4413121357,use of LLMs,53025,2025,Humanities,Arts and Humanities
-W4413121357,use of generative AI,56875,2025,Humanities,Arts and Humanities
-W4406455996,use of AI,4954,2025,Teaching History A Journal of Methods,Arts and Humanities
-W4408302836,integration of AI,2555,2025,Information Research an international electronic journal,Arts and Humanities
-W4408302836,integration of AI,3723,2025,Information Research an international electronic journal,Arts and Humanities
-W4408302836,integration of AI,5679,2025,Information Research an international electronic journal,Arts and Humanities
-W4408302836,application of AI,16529,2025,Information Research an international electronic journal,Arts and Humanities
+W4412600587,integration of AI,36576,2025,Nature,Arts and Humanities
+W4412600587,use of AI,104917,2025,Nature,Arts and Humanities
+W4412600587,application of AI,105147,2025,Nature,Arts and Humanities
+W7124924623,use of AI,26978,2025,IEEE International Conference on Cyber Humanities (IEEE-CH),Arts and Humanities
+W7124924623,use of AI,29255,2025,IEEE International Conference on Cyber Humanities (IEEE-CH),Arts and Humanities
+W7134199382,Application of AI,13594,2026,Journal of the Association for Information Science and Technology,Arts and Humanities
+W7134199382,use of AI,14801,2026,Journal of the Association for Information Science and Technology,Arts and Humanities
+W7134199382,use of generative AI,24186,2026,Journal of the Association for Information Science and Technology,Arts and Humanities
+W7134199382,use of AI,37089,2026,Journal of the Association for Information Science and Technology,Arts and Humanities
+W7143442326,use of large language models,255,2026,Studies in History and Philosophy of Science Part A,Arts and Humanities
+W7155700458,use of large language models,3182,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,use of LLMs,6600,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,application of generative AI,21266,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,use of LLMs,23492,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,"application of 
+LLMs",29182,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,application of LLMs,53718,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,application of LLMs,79158,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7155700458,use of LLM,85992,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W4414588358,use of large language models,78782,2026,International Conference on Machine Learning,Arts and Humanities
+W4220756794,"use of
+AI",3369,2022,Applied Sciences,Arts and Humanities
+W4220756794,use of AI,28626,2022,Applied Sciences,Arts and Humanities
+W4386165894,application of large language models,1169,2023,it - Information Technology,Arts and Humanities
+W4391472991,integration of ChatGPT,5932,2024,Studies in Humanities and Education,Arts and Humanities
+W4391472991,use of AI,11052,2024,Studies in Humanities and Education,Arts and Humanities
+W4391472991,deployment of AI,11254,2024,Studies in Humanities and Education,Arts and Humanities
+W4391472991,integration of AI,25717,2024,Studies in Humanities and Education,Arts and Humanities
+W4407308255,use of Large Language Models,12160,2025,arXiv,Arts and Humanities
+W4407308255,use of LLMs,17850,2025,arXiv,Arts and Humanities
+W4407308255,use of LLMs,49642,2025,arXiv,Arts and Humanities
+W7133211206,integration of Large Language Models,586,2026,Journal of Open Humanities Data,Arts and Humanities
+W7133211206,integration of LLMs,51447,2026,Journal of Open Humanities Data,Arts and Humanities
+W7125933733,use of large language models,135,2026,International Journal of Digital Humanities,Arts and Humanities
+W7125933733,application of large language models,5922,2026,International Journal of Digital Humanities,Arts and Humanities
+W7125933733,use of LLMs,7157,2026,International Journal of Digital Humanities,Arts and Humanities
+W7125933733,application of LLMs,8535,2026,International Journal of Digital Humanities,Arts and Humanities
+W7125933733,use of LLMs,16898,2026,International Journal of Digital Humanities,Arts and Humanities
+W7125933733,application of LLMs,55435,2026,International Journal of Digital Humanities,Arts and Humanities
+W7125933733,use of LLMs,57994,2026,International Journal of Digital Humanities,Arts and Humanities
+W4403116270,integration of AI,12910,2026,Historical Life Course Studies,Arts and Humanities
+W7118443991,use of AI,15131,2026,Journalism and Media,Arts and Humanities
+W7118443991,integration of LLMs,20638,2026,Journalism and Media,Arts and Humanities
+W7118443991,integration of AI,53125,2026,Journalism and Media,Arts and Humanities
+W7135044492,"adoption 
+of AI",120808,2026,Visual Informatics,Arts and Humanities
+W7165059701,integration of LLM,1892,2026,arXiv,Arts and Humanities
+W4391175853,application of AI,22497,2024,Information,Arts and Humanities
+W4404700554,Use of Large Language Models,72049,2024,Digital Studies in Language and Literature,Arts and Humanities
+W4416894740,use of AI,25062,2025,Computational Humanities Research,Arts and Humanities
+W7140176804,use of LLMs,45465,2026,PLoS ONE,Arts and Humanities
+W7131899902,use of AI,14855,2026,AI & Antiquity,Arts and Humanities
+W7131899902,integration of AI,20312,2026,AI & Antiquity,Arts and Humanities
+W7135219593,use of LLMs,3555,2026,Journal of Open Humanities Data,Arts and Humanities
+W7139909808,use of AI,58702,2026,Digital humanities quarterly,Arts and Humanities
+W7141064022,use of LLMs,5261,2026,DiRROS repository (University of Maribor),Arts and Humanities
+W7163194623,use of LLMs,6162,2026,arXiv,Arts and Humanities
+W7163888501,use of LLMs,81345,2026,Science studies,Arts and Humanities
+W7249923659,use of AI,134222,2026,,Arts and Humanities
+W4387329456,use of AI,13749,2023,Proceedings of the ACM on Human-Computer Interaction,Arts and Humanities
+W4412659847,application of AI,1395,2025,npj Heritage Science,Arts and Humanities
+W4414090048,use of LLMs,57066,2025,Journal of Cultural Analytics,Arts and Humanities
+W4412752618,use of AI,191460,2025,Routledge eBooks,Arts and Humanities
+W4412752618,use of AI,216164,2025,Routledge eBooks,Arts and Humanities
+W4409184916,application of AI,5219,2025,Journal of Machine and Computing,Arts and Humanities
+W4409184916,use of AI,12432,2025,Journal of Machine and Computing,Arts and Humanities
+W4415169525,use of AI,17638,2025,The Journal of African History,Arts and Humanities
+W4415169525,use of AI,80724,2025,The Journal of African History,Arts and Humanities
+W4416552915,use of LLMs,12625,2025,arXiv,Arts and Humanities
+W4416552915,use of AI,13747,2025,arXiv,Arts and Humanities
+W4416552915,use of AI,15242,2025,arXiv,Arts and Humanities
+W4416552915,use of AI,15599,2025,arXiv,Arts and Humanities
+W7129448976,integration of AI,7295,2026,Pedagogika,Arts and Humanities
+W7129448976,use of AI,7727,2026,Pedagogika,Arts and Humanities
+W7129448976,integration of AI,19001,2026,Pedagogika,Arts and Humanities
+W7129448976,integration of AI,20167,2026,Pedagogika,Arts and Humanities
+W7129487379,Use of AI,35,2026,International Journal of Digital Humanities,Arts and Humanities
+W7129487379,Use of AI,1142,2026,International Journal of Digital Humanities,Arts and Humanities
+W7129487379,integration of generative AI,60044,2026,International Journal of Digital Humanities,Arts and Humanities
+W7131881724,integration of AI,4545,2026,AI & Antiquity,Arts and Humanities
+W7138835732,use of large language models,8835,2026,International Journal of Humanities and Arts Computing,Arts and Humanities
+W7151257479,adoption of AI,536,2026,arXiv,Arts and Humanities
+W7151257479,deployment of AI,29783,2026,arXiv,Arts and Humanities
+W7161248821,Use of generative AI,72363,2026,arXiv,Arts and Humanities
+W7161734152,deployment of LLMs,52625,2026,Digital humanities quarterly,Arts and Humanities
+W7163875897,use of large language models,236,2026,Science studies,Arts and Humanities
+W7163875897,application of AI,56600,2026,Science studies,Arts and Humanities
+W7163891768,integration of LLMs,2940,2026,Science studies,Arts and Humanities
+W7163891768,use of GPT,5216,2026,Science studies,Arts and Humanities
+W7163891768,application of LLMs,5569,2026,Science studies,Arts and Humanities
+W7163891768,"integration of
+LLMs",16889,2026,Science studies,Arts and Humanities
+W7163891768,application of LLMs,45347,2026,Science studies,Arts and Humanities
+W7163891768,use of LLMs,45518,2026,Science studies,Arts and Humanities
+W7163891768,integration of LLMs,47118,2026,Science studies,Arts and Humanities
+W7163891768,integration of LLMs,64364,2026,Science studies,Arts and Humanities
+W7163891768,use of LLMs,64771,2026,Science studies,Arts and Humanities
+W7163891768,use of LLMs,65606,2026,Science studies,Arts and Humanities
+W7163891768,application of LLMs,66162,2026,Science studies,Arts and Humanities
+W7163891768,use of LLMs,67090,2026,Science studies,Arts and Humanities
+W7222964241,Use of AI,90485,2026,Computational Humanities Research,Arts and Humanities
+W4386074792,integration of AI,1921,2023,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4386074792,application of AI,5399,2023,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4386074792,"application 
+of AI",7804,2023,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4386074792,use of AI,14745,2023,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4386074792,application of AI,19194,2023,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4386074792,use of AI,26697,2023,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4392498786,use of Generative AI,1970,2024,Digital Scholarship in the Humanities,Arts and Humanities
+W4392498786,"use of Large Language
+Model",3147,2024,Digital Scholarship in the Humanities,Arts and Humanities
+W4392498786,use of Generative AI,6407,2024,Digital Scholarship in the Humanities,Arts and Humanities
+W4392498786,use of ChatGPT,31196,2024,Digital Scholarship in the Humanities,Arts and Humanities
+W4396821044,use of generative AI,20139,2024,arXiv,Arts and Humanities
+W4396821044,use of AI,23840,2024,arXiv,Arts and Humanities
+W4396821044,application of AI,28846,2024,arXiv,Arts and Humanities
+W4396821044,use of AI,32530,2024,arXiv,Arts and Humanities
+W4396821044,application of AI,32613,2024,arXiv,Arts and Humanities
+W4396821044,application of AI,33970,2024,arXiv,Arts and Humanities
+W4396821044,use of AI,39111,2024,arXiv,Arts and Humanities
+W4396821044,use of AI,40673,2024,arXiv,Arts and Humanities
+W4396821044,use of AI,41129,2024,arXiv,Arts and Humanities
+W4396821044,application of AI,47024,2024,arXiv,Arts and Humanities
+W4396821044,use of generative AI,47377,2024,arXiv,Arts and Humanities
+W4408106452,application of AI,1626,2025,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
+W4408106452,use of LLMs,4980,2025,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
+W7137677499,use of LLMs,528489,2025,,Arts and Humanities
+W4385681744,use of ChatGPT,4995,2023,arXiv,Arts and Humanities
+W4391420107,use of AI,4793,2024,Metaverse,Arts and Humanities
+W4391420107,use of AI,5433,2024,Metaverse,Arts and Humanities
+W4391420107,deployment of generative AI,6726,2024,Metaverse,Arts and Humanities
+W4391420107,use of LLMs,7170,2024,Metaverse,Arts and Humanities
+W4391420107,use of generative AI,10663,2024,Metaverse,Arts and Humanities
+W4391420107,integration of AI,44161,2024,Metaverse,Arts and Humanities
+W4391420107,use of AI,45741,2024,Metaverse,Arts and Humanities
+W4404306336,application of AI,11819,2024,arXiv,Arts and Humanities
+W4404306336,integration of AI,12380,2024,arXiv,Arts and Humanities
+W4404569249,use of LLMs,2504,2024,arXiv,Arts and Humanities
+W4404569249,"application
+of AI",17369,2024,arXiv,Arts and Humanities
+W4404569249,use of AI,18967,2024,arXiv,Arts and Humanities
+W4404569249,use of AI,19306,2024,arXiv,Arts and Humanities
+W4408302836,integration of AI,2555,2025,Information Research,Arts and Humanities
+W4408302836,integration of AI,3723,2025,Information Research,Arts and Humanities
+W4408302836,integration of AI,5679,2025,Information Research,Arts and Humanities
+W4408302836,application of AI,16529,2025,Information Research,Arts and Humanities
 W4408302836,"application 
-of AI",18345,2025,Information Research an international electronic journal,Arts and Humanities
-W4408302836,use of AI,20999,2025,Information Research an international electronic journal,Arts and Humanities
-W4409081354,integration of AI,43483,2025,Open Journal of Social Sciences,Arts and Humanities
-W4409081354,adoption of AI,52679,2025,Open Journal of Social Sciences,Arts and Humanities
-W4409081354,application of AI,56226,2025,Open Journal of Social Sciences,Arts and Humanities
-W4414475260,use of AI,3750,2025,AI & Antiquity,Arts and Humanities
-W4414475260,use of AI,5145,2025,AI & Antiquity,Arts and Humanities
-W4414475260,"use 
-of AI",9375,2025,AI & Antiquity,Arts and Humanities
-W4414475260,use of AI,21045,2025,AI & Antiquity,Arts and Humanities
-W4414475260,integration of AI,22481,2025,AI & Antiquity,Arts and Humanities
-W4416264839,use of LLMs,14758,2025,,Arts and Humanities
-W4416264839,use of LLMs,15092,2025,,Arts and Humanities
-W4416264839,integration of LLM,37135,2025,,Arts and Humanities
-W4417044082,use of LLMs,47066,2025,AI & Society,Arts and Humanities
-W4401892122,use of LLM,41431,2024,Er(r)go Teoria - Literatura - Kultura,Arts and Humanities
-W4404922782,application of AI,962,2024,,Arts and Humanities
-W4404922782,use of AI,9294,2024,,Arts and Humanities
+of AI",18345,2025,Information Research,Arts and Humanities
+W4408302836,use of AI,20999,2025,Information Research,Arts and Humanities
+W4417454787,use of Large Language Models,2377,2025,Electronics,Arts and Humanities
+W4417454787,"use of Large Language
+Models",10821,2025,Electronics,Arts and Humanities
+W4417454787,use of LLMs,23028,2025,Electronics,Arts and Humanities
+W4417454787,use of LLMs,52658,2025,Electronics,Arts and Humanities
+W4410313021,use of LLMs,27570,2025,Research Square,Arts and Humanities
+W4411578164,integration of Large Language Models,7162,2025,Machine Learning and Knowledge Extraction,Arts and Humanities
+W4411578164,"integration
+of LLM",10279,2025,Machine Learning and Knowledge Extraction,Arts and Humanities
+W4411578164,use of LLMs,16157,2025,Machine Learning and Knowledge Extraction,Arts and Humanities
+W4412360425,use of AI,7013,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W4412360425,application of AI,8349,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W4412360425,use of AI,9333,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W4412360425,use of AI,9842,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W4412360425,use of AI,13179,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W4412360425,"use of 
+AI",13591,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W4412360425,application of AI,15112,2025,International Journal of Emerging and Disruptive Innovation in Education: VISIONARIUM,Arts and Humanities
+W7118165672,integration of AI,30283,2026,Religions,Arts and Humanities
+W7127366585,application of AI,35212,2026,Emerging Technologies and Governance,Arts and Humanities
+W7127366585,integration of AI,36266,2026,Emerging Technologies and Governance,Arts and Humanities
+W7127366585,use of AI,46925,2026,Emerging Technologies and Governance,Arts and Humanities
+W7127366585,application of AI,47628,2026,Emerging Technologies and Governance,Arts and Humanities
+W7128172891,integration of AI,6930,2026,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
+W7128172891,application of AI,16127,2026,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
+W7130659618,use of generative AI,15619,2026,History,Arts and Humanities
+W7131813998,use of AI,110584,2026,Lirias,Arts and Humanities
+W7133247048,Deployment of AI,18736,2026,International Journal of Digital Humanities,Arts and Humanities
+W7139919179,application of LLMs,33126,2026,Digital humanities quarterly,Arts and Humanities
+W7140095347,"use of
+generative AI",5849,2026,,Arts and Humanities
+W7140134498,use of large language models,1895,2026,"Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL)",Arts and Humanities
+W7140170705,use of LLMs,47748,2026,Computational Humanities Research,Arts and Humanities
+W7140170705,use of AI,51742,2026,Computational Humanities Research,Arts and Humanities
+W7140217184,use of AI,63855,2026,Computational Humanities Research,Arts and Humanities
+W7154334569,deployment of AI,6310,2026,International Journal of Modern Education,Arts and Humanities
+W7154824516,use of AI,5675,2026,Advanced International Journal for Research,Arts and Humanities
+W7160153527,"use of
+Large Language Models",39643,2026,Language Resources and Evaluation Conference (LREC),Arts and Humanities
+W7160202725,"use 
+of GPT",35278,2026,Digital Scholarship in the Humanities,Arts and Humanities
+W7161748011,use of AI,32143,2026,Mağallaẗ al-dirāsāt al-iğtimāʿiyyaẗ,Arts and Humanities
+W7162304645,"use of 
+LLMs",51618,2026,AI & Society,Arts and Humanities
+W7163869820,use of AI,29621,2026,Indian Journal of Information Sources and Services,Arts and Humanities
+W7163918844,use of AI,40713,2026,Science studies,Arts and Humanities
+W7163918844,use of LLMs,41392,2026,Science studies,Arts and Humanities
+W7164108806,integration of AI,1783,2026,Neliti,Arts and Humanities
+W7164108806,integration of AI,3407,2026,Neliti,Arts and Humanities
+W7164108806,application of AI,4743,2026,Neliti,Arts and Humanities
+W7164108806,use of AI,25843,2026,Neliti,Arts and Humanities
+W7164161170,use of LLMs,1075,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,use of AI,13421,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,use of LLMs,18644,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,use of LLMs,19189,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,use of large language models,20666,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,application of LLMs,22243,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,"use of 
+LLMs",49787,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164161170,use of LLMs,59820,2026,International Journal of Engineering Trends and Technology,Arts and Humanities
+W7164642355,integration of AI,15369,2026,"Arabic Language, Literature & Culture",Arts and Humanities
+W7164702861,use of AI,15507,2026,Computational Linguistics in the Netherlands Journal,Arts and Humanities
+W7165204560,use of generative AI,42368,2026,Journal of Narrative and Language Studies,Arts and Humanities
+W7165802060,integration of Large Language Models,1938,2026,University of Science and Technology Journal for Engineering and Technology,Arts and Humanities
+W7165802060,"integration of Large 
+Language Models",20793,2026,University of Science and Technology Journal for Engineering and Technology,Arts and Humanities
+W7165802060,"integration of 
+Large Language Models",28629,2026,University of Science and Technology Journal for Engineering and Technology,Arts and Humanities
+W7165802060,integration of Large Language Models,36524,2026,University of Science and Technology Journal for Engineering and Technology,Arts and Humanities
+W7165802060,integration of Large Language Models,49451,2026,University of Science and Technology Journal for Engineering and Technology,Arts and Humanities
+W7166260062,Use of Generative AI,21230,2026,PhilPapers (PhilPapers Foundation),Arts and Humanities
+W7166260062,use of generative AI,22826,2026,PhilPapers (PhilPapers Foundation),Arts and Humanities
+W7166799497,use of AI,112250,2026,Ambix,Arts and Humanities
+W7166799497,use of generative AI,112298,2026,Ambix,Arts and Humanities
+W7168122961,use of AI,2853,2026,Creativity and Cognition,Arts and Humanities
+W7168122961,integration of LLMs,21476,2026,Creativity and Cognition,Arts and Humanities
+W7169702425,integration of large language models,3100,2026,IRIS UNIMORE (University of Modena and Reggio Emilia),Arts and Humanities
+W7169702425,integration of ChatGPT,55344,2026,IRIS UNIMORE (University of Modena and Reggio Emilia),Arts and Humanities
+W7169702425,deployment of GPT,57303,2026,IRIS UNIMORE (University of Modena and Reggio Emilia),Arts and Humanities
+W7169702425,integration of AI,66337,2026,IRIS UNIMORE (University of Modena and Reggio Emilia),Arts and Humanities
+W7201835260,adoption of AI,38978,2026,Ambix,Arts and Humanities
+W7201835260,use of large language models,41707,2026,Ambix,Arts and Humanities
+W7201835260,use of large language models,45103,2026,Ambix,Arts and Humanities
+W7201835260,use of AI,76245,2026,Ambix,Arts and Humanities
+W7203440112,integration of large language models,611,2026,Digital Humanities and Society Studies,Arts and Humanities
+W7208825963,integration of generative AI,22406,2026,Liberal Journal of Language & Literature Review,Arts and Humanities
+W7208825963,integration of AI,32698,2026,Liberal Journal of Language & Literature Review,Arts and Humanities
+W7213982122,use of LLMs,13626,2026,Information Technology and Libraries,Arts and Humanities
+W7219904935,integration of AI,44871,2026,CyberLeninK (CyberLeninka),Arts and Humanities
+W7223055778,use of large language models,3674,2026,HAL,Arts and Humanities
+W4406916533,use of AI,4520,2025,Journal of Open Humanities Data,Arts and Humanities
+W4414064474,application of large language models,62907,2025,KNOWLEDGE ORGANIZATION,Arts and Humanities
+W4417452188,use of AI,4658,2025,Advances in Archaeological Practice,Arts and Humanities
+W4417452188,application of AI,8074,2025,Advances in Archaeological Practice,Arts and Humanities
+W4395664723,use of LLMs,54120,2024,Informatics,Arts and Humanities
+W4399390339,use of AI,4241,2024,Frontiers in artificial intelligence and applications,Arts and Humanities
+W4399390339,use of AI,6732,2024,Frontiers in artificial intelligence and applications,Arts and Humanities
+W4399390339,integration of AI,8461,2024,Frontiers in artificial intelligence and applications,Arts and Humanities
+W4409563883,use of AI,13124,2025,AI,Arts and Humanities
+W4409563883,use of Generative AI,46881,2025,AI,Arts and Humanities
+W4409563883,application of AI,53147,2025,AI,Arts and Humanities
+W4410557153,"use 
+of LLMs",26972,2025,Acta Historica Tallinnensia,Arts and Humanities
+W4410557153,use of LLMs,28081,2025,Acta Historica Tallinnensia,Arts and Humanities
+W4392775055,"use of
+AI",200266,2024,Cambridge University Press eBooks,Arts and Humanities
+W4413854716,integration of AI,1642,2025,LatIA,Arts and Humanities
+W4413854716,use of AI,1950,2025,LatIA,Arts and Humanities
+W4413854716,integration of AI,16213,2025,LatIA,Arts and Humanities
+W4413854716,application of AI,19140,2025,LatIA,Arts and Humanities
+W4413854716,Application of AI,26611,2025,LatIA,Arts and Humanities
+W4413854716,Application of AI,26846,2025,LatIA,Arts and Humanities
+W4413854716,use of AI,33641,2025,LatIA,Arts and Humanities
+W4413854716,use of AI,46324,2025,LatIA,Arts and Humanities
+W4414709284,use of LLM,35857,2025,Computational Humanities Research,Arts and Humanities
+W4402676995,application of LLMs,9934,2024,Electronics,Arts and Humanities
+W4403024831,use of LLMs,18264,2024,Historical Methods: A Journal of Quantitative and Interdisciplinary History,Arts and Humanities
+W4403024831,use of AI,39457,2024,Historical Methods: A Journal of Quantitative and Interdisciplinary History,Arts and Humanities
+W4403024831,use of AI,75533,2024,Historical Methods: A Journal of Quantitative and Interdisciplinary History,Arts and Humanities
+W4404781013,application of LLMs,4582,2024,International Conference on Natural Language Processing for Digital Humanities (NLP4DH),Arts and Humanities
+W4408079643,integration of AI,14660,2025,Proceeding ISETH (International Summit on Science Technology and Humanity),Arts and Humanities
+W4408079643,application of AI,15321,2025,Proceeding ISETH (International Summit on Science Technology and Humanity),Arts and Humanities
+W4408079643,application of AI,26821,2025,Proceeding ISETH (International Summit on Science Technology and Humanity),Arts and Humanities
+W4408079643,application of AI,27683,2025,Proceeding ISETH (International Summit on Science Technology and Humanity),Arts and Humanities
+W4408079643,use of AI,29961,2025,Proceeding ISETH (International Summit on Science Technology and Humanity),Arts and Humanities
+W4411112748,application of large language models,8870,2025,Historical Methods: A Journal of Quantitative and Interdisciplinary History,Arts and Humanities
+W4413331957,integration of AI,8969,2025,Data & Metadata,Arts and Humanities
+W4413331957,integration of AI,23477,2025,Data & Metadata,Arts and Humanities
+W4413331957,application of AI,36304,2025,Data & Metadata,Arts and Humanities
+W4414012543,integration of AI,2686,2025,Online Journal of Applied Knowledge Management,Arts and Humanities
+W4415152979,use of AI,5597,2025,Journal of Data Mining & Digital Humanities,Arts and Humanities
+W4415152979,use of LLMs,5680,2025,Journal of Data Mining & Digital Humanities,Arts and Humanities
+W4415152979,use of AI,6090,2025,Journal of Data Mining & Digital Humanities,Arts and Humanities
+W4415318690,application of large language models,298,2025,arXiv,Arts and Humanities
+W4415318690,Application of Large Language Models,1724,2025,arXiv,Arts and Humanities
+W4415318690,adoption of LLMs,2509,2025,arXiv,Arts and Humanities
+W4415318690,application of large language models,2615,2025,arXiv,Arts and Humanities
+W4415318690,Use of Large Language Models,3480,2025,arXiv,Arts and Humanities
+W4415318690,application of LLMs,6295,2025,arXiv,Arts and Humanities
+W4415318690,application of large language models,58251,2025,arXiv,Arts and Humanities
+W7119490791,use of AI,6850,2025,The American Archivist,Arts and Humanities
+W7119490791,use of AI,52643,2025,The American Archivist,Arts and Humanities
+W7119490791,use of AI,52934,2025,The American Archivist,Arts and Humanities
+W7119490791,use of AI,53414,2025,The American Archivist,Arts and Humanities
+W4387057971,use of AI,2717,2023,International Journal on Perceptive and Cognitive Computing,Arts and Humanities
+W4387057971,application of AI,9477,2023,International Journal on Perceptive and Cognitive Computing,Arts and Humanities
+W4391788167,integration of AI,1980,2024,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4391788167,application of AI,6220,2024,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4391788167,use of AI,19064,2024,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4391788167,application of AI,21776,2024,Digital Applications in Archaeology and Cultural Heritage,Arts and Humanities
+W4400657458,use of AI,11822,2024,Forum for Linguistic Studies,Arts and Humanities
+W4400657458,use of AI,37990,2024,Forum for Linguistic Studies,Arts and Humanities
+W4400657458,use of AI,40268,2024,Forum for Linguistic Studies,Arts and Humanities
+W4400657458,use of AI,41035,2024,Forum for Linguistic Studies,Arts and Humanities
+W4400657458,use of AI,42348,2024,Forum for Linguistic Studies,Arts and Humanities
+W4400657458,integration of AI,42400,2024,Forum for Linguistic Studies,Arts and Humanities
+W4400657458,use of AI,42873,2024,Forum for Linguistic Studies,Arts and Humanities
+W4381333253,use of GPT,10875,2023,Open Research Europe,Arts and Humanities
+W4399911745,application of LLMs,7543,2024,CEUR Workshop Proceedings,Arts and Humanities
+W4415795109,"use of
+generative AI",5652,2024,Journal of Digital History,Arts and Humanities
+W4415795109,adoption of LLM,55432,2024,Journal of Digital History,Arts and Humanities
 W4407142680,integration of AI,67144,2025,Pakistan Journal of Life and Social Sciences (PJLSS),Arts and Humanities
-W4410790087,use of AI,72587,2024,Society Document Communication,Arts and Humanities
-W3213628163,application of AI,2242,2022,arXiv (Cornell University),Arts and Humanities
-W4393905690,"use of large language
-models",25499,2024,arXiv (Cornell University),Arts and Humanities
-W4399992003,use of AI,6567,2024,arXiv (Cornell University),Arts and Humanities
-W4399992003,integration of AI,27933,2024,arXiv (Cornell University),Arts and Humanities
-W4399992003,use of AI,28272,2024,arXiv (Cornell University),Arts and Humanities
-W4368897300,"use of large language
-models",64589,2023,Zenodo (CERN European Organization for Nuclear Research),Arts and Humanities
-W4206838616,application of AI,6433,2022,,Arts and Humanities
-W4283774593,use of AI,53,2022,ASIANetwork Exchange A Journal for Asian Studies in the Liberal Arts,Arts and Humanities
-W4387815066,application of AI,344256,2023,Digital humanities research,Arts and Humanities
-W4387815069,application of AI,344403,2023,Digital humanities research,Arts and Humanities
-W4389308279,use of ai,1610,2023,Journal of Analysis and Computations,Arts and Humanities
-W4389308279,use of Ai,2731,2023,Journal of Analysis and Computations,Arts and Humanities
-W4389308279,"application 
-of ai",3117,2023,Journal of Analysis and Computations,Arts and Humanities
-W4389308279,use of ai,3350,2023,Journal of Analysis and Computations,Arts and Humanities
-W4390582132,use of AI,7318,2024,Linköping electronic conference proceedings,Arts and Humanities
-W4390582132,application of AI,9404,2024,Linköping electronic conference proceedings,Arts and Humanities
-W4390582132,use of AI,10116,2024,Linköping electronic conference proceedings,Arts and Humanities
-W4390582132,application of AI,20260,2024,Linköping electronic conference proceedings,Arts and Humanities
-W4391824561,integration of AI,29800,2024,A Moveable Type,Arts and Humanities
-W4392019607,"use
-of LLMs",873,2024,arXiv (Cornell University),Arts and Humanities
-W4392019607,use of LLMs,15615,2024,arXiv (Cornell University),Arts and Humanities
-W4392019863,"application
-of large language models",609,2024,arXiv (Cornell University),Arts and Humanities
-W4392019863,adoption of large language models,2861,2024,arXiv (Cornell University),Arts and Humanities
-W4395482495,application of LLM,10800,2024,arXiv (Cornell University),Arts and Humanities
-W4395482495,integration of generative AI,11911,2024,arXiv (Cornell University),Arts and Humanities
-W4399033271,integration of AI,9658,2024,International Journal For Multidisciplinary Research,Arts and Humanities
-W4399033271,integration of AI,13316,2024,International Journal For Multidisciplinary Research,Arts and Humanities
-W4399907838,integration of AI,16716,2024,International Research Journal of Modernization in Engineering Technology and Science,Arts and Humanities
-W4400025164,use of AI,4241,2024,arXiv (Cornell University),Arts and Humanities
-W4400025164,use of AI,6732,2024,arXiv (Cornell University),Arts and Humanities
-W4400025164,integration of AI,8461,2024,arXiv (Cornell University),Arts and Humanities
-W4400472273,use of Large Language Models,33893,2024,Linköping electronic conference proceedings,Arts and Humanities
-W4401307406,"application of
-AI",4710,2024,arXiv (Cornell University),Arts and Humanities
-W4401307406,adoption of AI,5120,2024,arXiv (Cornell University),Arts and Humanities
-W4402323922,application of AI,1754,2024,,Arts and Humanities
-W4402323922,"application 
-of AI",10039,2024,,Arts and Humanities
-W4402812445,use of AI,12780,2024,Hypothesis Research Journal for Health Information Professionals,Arts and Humanities
-W4404503536,integration of AI,304943,2024,,Arts and Humanities
-W4404503536,integration of AI,365542,2024,,Arts and Humanities
-W4404503536,integration of AI,366611,2024,,Arts and Humanities
-W4404503536,"application 
-of AI",374118,2024,,Arts and Humanities
-W4404503536,"application 
-of AI",374349,2024,,Arts and Humanities
-W4404503536,adoption of AI,374426,2024,,Arts and Humanities
-W4404569797,use of AI,65677,2024,arXiv (Cornell University),Arts and Humanities
-W4404835458,Use of Large Language Models,42782,2024,Digital studies in language and literature,Arts and Humanities
-W4405550183,use of AI,14793,2024,,Arts and Humanities
-W4405550183,use of AI,21650,2024,,Arts and Humanities
+W4412915970,Integration of AI,27447,2025,Journal of Internet Services and Information Security,Arts and Humanities
+W4413449901,application of AI,1716,2025,Journal of Artificial Intelligence Research and Innovation,Arts and Humanities
+W4413449901,application of AI,13532,2025,Journal of Artificial Intelligence Research and Innovation,Arts and Humanities
+W4413983048,integration of AI,2097,2025,Encyclopedia,Arts and Humanities
+W4413983048,integration of AI,41000,2025,Encyclopedia,Arts and Humanities
+W4413983048,Integration of AI,45390,2025,Encyclopedia,Arts and Humanities
+W4413983048,integration of AI,45426,2025,Encyclopedia,Arts and Humanities
+W4413983048,integration of AI,47517,2025,Encyclopedia,Arts and Humanities
+W4414592670,application of LLMs,16559,2025,Electronics,Arts and Humanities
+W4414709701,use of AI,72016,2025,Computational Humanities Research,Arts and Humanities
+W4415156699,use of AI,38079,2025,Discover Education,Arts and Humanities
+W4415967367,use of LLMs,24788,2025,arXiv,Arts and Humanities
+W4416035804,application of LLMs,5312,2025,Conference on Empirical Methods in Natural Language Processing (EMNLP),Arts and Humanities
+W4416417144,application of LLMs,2464,2025,Publications,Arts and Humanities
+W4416417144,"application of Large Language
+Models",6355,2025,Publications,Arts and Humanities
+W4416417144,application of AI,15397,2025,Publications,Arts and Humanities
+W4416868500,use of Large Language Models,2008,2025,De Gruyter eBooks,Arts and Humanities
+W7118078769,integration of AI,958,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,application of AI,1232,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,use of AI,6930,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,application of AI,13347,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,integration of AI,13459,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,integration of AI,14555,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,integration of AI,19698,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,use of generative AI,46259,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,"integration of 
+generative AI",48832,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,application of AI,51875,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,adoption of Generative AI,54620,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,integration of AI,73257,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,Integration of AI,74034,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,integration of AI,74190,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W7118078769,integration of AI,78590,2025,e-Jurnal Penyelidikan dan Inovasi,Arts and Humanities
+W4416191003,integration of AI,6393,2022,Magna Scientia Advanced Research and Reviews,Arts and Humanities
+W4416191003,integration of AI,19304,2022,Magna Scientia Advanced Research and Reviews,Arts and Humanities
+W4416191003,integration of AI,39464,2022,Magna Scientia Advanced Research and Reviews,Arts and Humanities
+W7139934337,application of AI,45520,2024,Digital humanities quarterly,Arts and Humanities
+W4400248658,application of AI,514545,2024,Routledge eBooks,Arts and Humanities
+W4400248658,application of AI,517009,2024,Routledge eBooks,Arts and Humanities
+W4387958091,use of AI,12213,2023,Exchanges: The Interdisciplinary Research Journal,Arts and Humanities
+W4387958091,use of AI,13818,2023,Exchanges: The Interdisciplinary Research Journal,Arts and Humanities
+W4389982134,adoption of AI,2286,2023,Edition Museum,Arts and Humanities
+W4389982134,use of AI,15161,2023,Edition Museum,Arts and Humanities
+W4389982134,use of AI,26325,2023,Edition Museum,Arts and Humanities
+W4396860121,use of AI,25062,2024,Humanities and Social Sciences Communications,Arts and Humanities
+W4410008183,use of LLMs,48606,2025,The London Journal,Arts and Humanities
+W4410070848,use of AI,2026,2025,Heritage,Arts and Humanities
+W4410070848,application of LLMs,7821,2025,Heritage,Arts and Humanities
+W4410070848,application of LLMs,14641,2025,Heritage,Arts and Humanities
+W4410076514,use of large language models,80209,2025,npj Heritage Science,Arts and Humanities
+W4412013160,integration of AI,1760,2025,Journal of Informatics Education and Research,Arts and Humanities
+W4412013160,integration of AI,4830,2025,Journal of Informatics Education and Research,Arts and Humanities
+W4412013160,Integration of AI,12267,2025,Journal of Informatics Education and Research,Arts and Humanities
+W4412147993,use of AI,30162,2025,Preprints.org,Arts and Humanities
+W4414110760,use of LLMs,18277,2025,Journal of Cultural Analytics,Arts and Humanities
+W4414615395,"application of
+LLMs",6021,2025,Applied Sciences,Arts and Humanities
+W4414615395,"application of
+large language models",10735,2025,Applied Sciences,Arts and Humanities
+W4415169358,adoption of AI,18318,2025,Advances in Archaeological Practice,Arts and Humanities
+W4415265894,"adoption 
+of large language models",95186,2025,University of London Press eBooks,Arts and Humanities
+W4415265894,use of AI,159759,2025,University of London Press eBooks,Arts and Humanities
+W4415359100,"use of
+LLMs",16693,2025,International Symposium on Grids and Clouds (ISGC),Arts and Humanities
+W4416264704,application of LLMs,9809,2025,,Arts and Humanities
+W4416264704,application of LLM,10208,2025,,Arts and Humanities
+W4416712223,use of AI,5297,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,7017,2025,arXiv,Arts and Humanities
+W4416712223,integration of AI,35566,2025,arXiv,Arts and Humanities
+W4416712223,application of AI,39285,2025,arXiv,Arts and Humanities
+W4416712223,integration of AI,40816,2025,arXiv,Arts and Humanities
+W4416712223,application of AI,41240,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,47738,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,48016,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,48127,2025,arXiv,Arts and Humanities
+W4416712223,integration of AI,49279,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,50542,2025,arXiv,Arts and Humanities
+W4416712223,use of generative AI,51932,2025,arXiv,Arts and Humanities
+W4416712223,use of generative AI,60364,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,60429,2025,arXiv,Arts and Humanities
+W4416712223,integration of AI,60787,2025,arXiv,Arts and Humanities
+W4416712223,use of AI,62148,2025,arXiv,Arts and Humanities
+W4416712223,deployment of AI,69295,2025,arXiv,Arts and Humanities
+W4416712223,"integration
+of AI",71365,2025,arXiv,Arts and Humanities
+W4417033786,use of AI,68064,2025,Computational Humanities Research,Arts and Humanities
+W4417299858,"integration of 
+LLMs",10599,2025,AI & Society,Arts and Humanities
+W4417486303,Use of AI,66169,2025,Computational Humanities Research,Arts and Humanities
+W7205669775,use of AI,25958,2025,NVA (Nasjonalt vitenarkiv),Arts and Humanities
+W4387487261,application of GPT,48394,2023,Acta Informatica Pragensia,Arts and Humanities
+W4400324519,use of AI,22292,2024,Journal of Open Humanities Data,Arts and Humanities
+W4405173277,application of LLMs,33453,2024,arXiv,Arts and Humanities
+W4400779769,use of AI,8314,2024,Journal of Cultural Analytics,Arts and Humanities
+W4393971145,use of AI,5146,2024,ACM International Conference on Intelligent User Interfaces (IUI),Arts and Humanities
+W7131790456,application of Large Language Models,5937,2024,Language Resources and Evaluation Conference (LREC),Arts and Humanities
+W4402993280,use of AI,17570,2025,Mètode: Revista de difusió de la investigació de la Universitat de Valencia,Arts and Humanities
 W4406407757,application of AI,10219,2025,Proceeding of International Seminar Enrichment of Career by Knowledge of Language and Literature,Arts and Humanities
 W4406407757,"use of 
 AI",11440,2025,Proceeding of International Seminar Enrichment of Career by Knowledge of Language and Literature,Arts and Humanities
@@ -98,30 +417,230 @@ W4406407757,application of AI,11702,2025,Proceeding of International Seminar Enr
 W4406407757,use of AI,12792,2025,Proceeding of International Seminar Enrichment of Career by Knowledge of Language and Literature,Arts and Humanities
 W4406407757,use of AI,17709,2025,Proceeding of International Seminar Enrichment of Career by Knowledge of Language and Literature,Arts and Humanities
 W4406407757,use of AI,20969,2025,Proceeding of International Seminar Enrichment of Career by Knowledge of Language and Literature,Arts and Humanities
-W4406601355,use of generative AI,45226,2024,Dacoromania litteraria,Arts and Humanities
-W4406735017,"use of
-LLMs",419,2025,ArXiv.org,Arts and Humanities
-W4406735017,use of LLMs,3521,2025,ArXiv.org,Arts and Humanities
-W4406735017,use of LLM,9919,2025,ArXiv.org,Arts and Humanities
-W4407569664,"use of large
-language models",52866,2025,ArXiv.org,Arts and Humanities
+W4411164272,use of generative AI,1051,2025,Scholarly Editing,Arts and Humanities
+W4411164272,use of generative AI,4896,2025,Scholarly Editing,Arts and Humanities
+W4411164272,"use of generative
+AI",8493,2025,Scholarly Editing,Arts and Humanities
+W4411164272,adoption of generative AI,27760,2025,Scholarly Editing,Arts and Humanities
+W4412351497,"integration of 
+AI",26569,2025,AT-TURAS: Jurnal Studi Keislaman,Arts and Humanities
+W4414043201,use of AI,50288,2025,Digital Scholarship in the Humanities,Arts and Humanities
+W4414093117,use of generative AI,42423,2025,International Journal For Multidisciplinary Research,Arts and Humanities
+W4414093117,use of AI,51803,2025,International Journal For Multidisciplinary Research,Arts and Humanities
+W4414093117,use of AI,52836,2025,International Journal For Multidisciplinary Research,Arts and Humanities
+W4414164742,deployment of AI,3183,2025,Journal of Digital Islamicate Research,Arts and Humanities
+W4414164742,adoption of AI,9616,2025,Journal of Digital Islamicate Research,Arts and Humanities
+W4415013359,use of AI,9327,2025,arXiv,Arts and Humanities
+W4415449155,use of AI,15329,2025,,Arts and Humanities
+W4416780148,use of AI,43980,2025,Histories,Arts and Humanities
+W4416780148,use of ChatGPT,45402,2025,Histories,Arts and Humanities
+W7111736513,use of LLMs,38382,2025,Uppsala University Publications (Uppsala University),Arts and Humanities
+W7111736513,deployment of LLMs,58954,2025,Uppsala University Publications (Uppsala University),Arts and Humanities
+W7111929558,integration of AI,11302,2025,Lirias,Arts and Humanities
+W7112796553,"use of large language 
+models",29234,2025,CINECA IRIS Institutial research information system (University of Pisa),Arts and Humanities
+W7125419185,application of large language models,10170,2025,nCOGNITO - Kognitív Kultúraelméleti Közlemények,Arts and Humanities
+W7152412317,"use of Large Language
+Models",77453,2025,theses.fr (ABES),Arts and Humanities
+W7160386792,use of large language models,19574,2025,Relevant Tomorrow,Arts and Humanities
+W7217619790,integration of AI,4247,2025,"TPM Testing, psychometrics, methodology in applied psychology",Arts and Humanities
+W4390026421,use of AI,3671,2023,Edition Museum,Arts and Humanities
+W4390676647,use of AI,15127,2023,Tidskrift för ABM,Arts and Humanities
+W4390676647,application of AI,16681,2023,Tidskrift för ABM,Arts and Humanities
+W4399748412,use of AI,468,2024,Routledge eBooks,Arts and Humanities
+W4399748412,use of AI,244901,2024,Routledge eBooks,Arts and Humanities
+W4404521606,integration of large language models,983,2024,Journal for Digital Legal History,Arts and Humanities
+W4404521606,use of LLMs,54966,2024,Journal for Digital Legal History,Arts and Humanities
+W4405337171,integration of ai,23653,2024,Cogent Arts and Humanities,Arts and Humanities
+W4405337171,use of ai,41084,2024,Cogent Arts and Humanities,Arts and Humanities
+W4392101421,use of large language models,7384,2024,Informatics,Arts and Humanities
+W4406583025,integration of AI,4821,2024,Global Journal of Human-Social Science,Arts and Humanities
+W4406870750,use of AI,2681,2024,ABUAD Journal of the Humanities-AGIDIGBO,Arts and Humanities
+W4406870750,integration of AI,33766,2024,ABUAD Journal of the Humanities-AGIDIGBO,Arts and Humanities
+W4406870750,application of AI,35963,2024,ABUAD Journal of the Humanities-AGIDIGBO,Arts and Humanities
+W4407894259,use of AI,789,2025,Frontiers in Computing and Intelligent Systems,Arts and Humanities
+W4407894259,application of AI,17114,2025,Frontiers in Computing and Intelligent Systems,Arts and Humanities
+W4408410766,use of AI,16015,2025,Humanities,Arts and Humanities
+W4408473535,use of generative AI,63292,2025,Springer eBooks,Arts and Humanities
+W4409394216,application of AI,55194,2025,Journal of Economics and Management Sciences,Arts and Humanities
+W4409411339,application of AI,45011,2025,Böhlau Verlag eBooks,Arts and Humanities
+W4411120599,use of AI,39568,2025,"Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature (LaTeCH-CLfL)",Arts and Humanities
+W4411457515,use of AI,12623,2025,"Shanlax International Journal of Arts, Science and Humanities",Arts and Humanities
+W4411460721,use of AI,4899,2025,"Shanlax International Journal of Arts, Science and Humanities",Arts and Humanities
+W4412395007,use of ChatGPT,45100,2025,Open Theology,Arts and Humanities
+W4413082561,application of AI,3728,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,integration of AI,5472,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,application of AI,7351,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,use of AI,7701,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,integration of AI,16337,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,integration of AI,20097,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,use of AI,20348,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,integration of AI,20974,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,use of AI,21546,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,use of AI,28380,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413082561,use of AI,28396,2025,Al-Noor Journal for Digital Media Studies,Arts and Humanities
+W4413285616,use of AI,6118,2025,Research and extension journal,Arts and Humanities
+W4413285616,use of AI,16925,2025,Research and extension journal,Arts and Humanities
+W4413285616,application of AI,40635,2025,Research and extension journal,Arts and Humanities
+W4413285616,integration of AI,42288,2025,Research and extension journal,Arts and Humanities
+W4413285616,integration of AI,44096,2025,Research and extension journal,Arts and Humanities
+W4413285616,integration of AI,47211,2025,Research and extension journal,Arts and Humanities
+W4413697767,application of LLMs,14899,2025,Linköping electronic conference proceedings,Arts and Humanities
+W4414244449,use of AI,14408,2025,Information Technology and Libraries,Arts and Humanities
+W4414577292,use of AI,39507,2025,arXiv,Arts and Humanities
+W4415147886,application of AI,729,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,integration of AI,1212,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,application of AI,6367,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,integration of AI,8488,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,application of AI,10936,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,integration of AI,12915,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,application of AI,13516,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,application of AI,16856,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,use of AI,17597,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,integration of AI,19071,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4415147886,application of AI,20803,2025,ARMADA: Jurnal Penelitian Multidisiplin,Arts and Humanities
+W4416026247,integration of AI,1549,2025,Vidyottama Sanatana: International Journal of Hindu Science and Religious Studies,Arts and Humanities
+W4416026247,integration of AI,33484,2025,Vidyottama Sanatana: International Journal of Hindu Science and Religious Studies,Arts and Humanities
+W4417500594,application of AI,5843,2025,ShodhKosh: Journal of Visual and Performing Arts,Arts and Humanities
+W4417500594,use of AI,26327,2025,ShodhKosh: Journal of Visual and Performing Arts,Arts and Humanities
+W7105879780,use of large language models,2865,2025,arXiv,Arts and Humanities
+W7106105254,integration of AI,14008,2025,International Journal of English Literature and Social Sciences,Arts and Humanities
+W7106105254,use of AI,23446,2025,International Journal of English Literature and Social Sciences,Arts and Humanities
+W7106105254,use of large language models,33657,2025,International Journal of English Literature and Social Sciences,Arts and Humanities
+W7121253251,integration of AI,6583,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,application of AI,11142,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,integration of AI,21639,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,application of AI,23809,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,use of AI,26376,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,integration of AI,28977,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,application of AI,34583,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,application of AI,37148,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,application of AI,37578,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,use of AI,39341,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,use of AI,40528,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,use of AI,41299,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,integration of AI,42368,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,integration of AI,54029,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,adoption of AI,55180,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,integration of AI,57873,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,integration of AI,67074,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7121253251,Use of AI,72340,2025,Xpertno International Journal of Interdisciplinary Research,Arts and Humanities
+W7147158798,use of AI,998,2025,CEUR Workshop Proceedings,Arts and Humanities
+W7154623519,adoption of Large Language Models,6722,2025,MUN HWA JAE - Annual Review in Cultural Heritage Studies,Arts and Humanities
+W7161277410,integration of AI,32081,2025,International Conference on Information Education and Artificial Intelligence (ICIEAI),Arts and Humanities
+W4387815066,application of AI,344256,2023,Digital humanities research,Arts and Humanities
+W4390592138,use of LLM,29163,2023,DigItalia,Arts and Humanities
+W4390582132,use of AI,7318,2024,Linköping electronic conference proceedings,Arts and Humanities
+W4390582132,application of AI,9404,2024,Linköping electronic conference proceedings,Arts and Humanities
+W4390582132,use of AI,10116,2024,Linköping electronic conference proceedings,Arts and Humanities
+W4390582132,application of AI,20260,2024,Linköping electronic conference proceedings,Arts and Humanities
+W4400248258,application of AI,48744,2024,Routledge eBooks,Arts and Humanities
+W4400248258,application of AI,51208,2024,Routledge eBooks,Arts and Humanities
+W4403105938,use of ChatGPT,4093,2024,Theory and Practice in Language Studies,Arts and Humanities
+W4403105938,application of ChatGPT,7221,2024,Theory and Practice in Language Studies,Arts and Humanities
+W4403105938,use of AI,32270,2024,Theory and Practice in Language Studies,Arts and Humanities
+W4403105938,use of AI,35564,2024,Theory and Practice in Language Studies,Arts and Humanities
+W4404781162,use of LLMs,25467,2024,International Conference on Natural Language Processing for Digital Humanities (NLP4DH),Arts and Humanities
+W4408871635,use of large language models,60460,2024,Rasprave Instituta za hrvatski jezik i jezikoslovlje,Arts and Humanities
+W4408871635,use of LLMs,61998,2024,Rasprave Instituta za hrvatski jezik i jezikoslovlje,Arts and Humanities
+W4387608578,use of ChatGPT,13517,2023,Annals of Computer Science and Information Systems,Arts and Humanities
+W4389960793,adoption of AI,8667,2023,Disegno,Arts and Humanities
+W4389960793,"use of Large 
+Language Models",20514,2023,Disegno,Arts and Humanities
+W7217260350,application of large language models,10955,2023,Advances in Social Sciences and Management,Arts and Humanities
+W7217260350,integration of LLMs,11343,2023,Advances in Social Sciences and Management,Arts and Humanities
+W4294098366,use of AI,64815,2022,Repository@Nottingham (University of Nottingham),Arts and Humanities
+W7239595711,use of AI,9217,2022,CEUR Workshop Proceedings,Arts and Humanities
+W7239595711,use of AI,14145,2022,CEUR Workshop Proceedings,Arts and Humanities
+W7239595711,use of AI,20282,2022,CEUR Workshop Proceedings,Arts and Humanities
+W4394571487,integration of AI,10626,2024,Research Square,Arts and Humanities
+W4394571487,integration of AI,12347,2024,Research Square,Arts and Humanities
+W4394571487,use of AI,18815,2024,Research Square,Arts and Humanities
+W4394571487,application of AI,31976,2024,Research Square,Arts and Humanities
+W4394571487,integration of AI,33210,2024,Research Square,Arts and Humanities
+W4404568797,use of LLMs,10529,2024,Historical Studies in the Natural Sciences,Arts and Humanities
+W7217169359,integration of AI,3292,2023,Journal of Propulsion Technology,Arts and Humanities
+W7217169359,application of AI,20750,2023,Journal of Propulsion Technology,Arts and Humanities
+W7239522160,application of LLMs,1123,2023,CEUR Workshop Proceedings,Arts and Humanities
+W7239522160,use of LLMs,25600,2023,CEUR Workshop Proceedings,Arts and Humanities
+W4365399139,use of AI,41707,2022,"Beyond Philology An International Journal of Linguistics, Literary Studies and English Language Teaching",Arts and Humanities
+W4392308675,application of AI,7805,2024,Applied Mathematics and Nonlinear Sciences,Arts and Humanities
+W4394796045,application of AI,808,2024,International Journal For Multidisciplinary Research,Arts and Humanities
+W4394796045,integration of AI,1276,2024,International Journal For Multidisciplinary Research,Arts and Humanities
+W4400472273,use of Large Language Models,33893,2024,Linköping electronic conference proceedings,Arts and Humanities
+W4402090621,use of GPT,4910,2024,International Journal of Research and Innovation in Social Science,Arts and Humanities
+W4402090621,Use of LLM,6883,2024,International Journal of Research and Innovation in Social Science,Arts and Humanities
+W4409093708,Use of Large Language Models,26935,2024,it - Information Technology,Arts and Humanities
+W7239656663,integration of LLMs,2249,2024,CEUR Workshop Proceedings,Arts and Humanities
+W7239656663,use of AI,19686,2024,CEUR Workshop Proceedings,Arts and Humanities
+W7239656663,integration of AI,24431,2024,CEUR Workshop Proceedings,Arts and Humanities
+W7239656663,"adoption of
+AI",26220,2024,CEUR Workshop Proceedings,Arts and Humanities
+W7239656663,use of AI,27029,2024,CEUR Workshop Proceedings,Arts and Humanities
+W4387814663,application of AI,41325,2023,Digital humanities research,Arts and Humanities
+W4387815069,application of AI,344403,2023,Digital humanities research,Arts and Humanities
+W4388189504,use of AI,17571,2023,International Conference on Digital Libraries for Musicology (DLfM),Arts and Humanities
+W4391251261,use of AI,2512,2023,"American, British and Canadian Studies",Arts and Humanities
+W4391251261,application of AI,3243,2023,"American, British and Canadian Studies",Arts and Humanities
+W4391251261,application of AI,3653,2023,"American, British and Canadian Studies",Arts and Humanities
+W4408741334,use of large language models,5078,2023,INTI Journal,Arts and Humanities
+W4408741334,application of LLMs,28007,2023,INTI Journal,Arts and Humanities
+W7204015512,use of AI,4074,2023,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7204656933,use of AI,697,2023,International Journal of English and Education,Arts and Humanities
+W7239514667,application of AI,18553,2023,CEUR Workshop Proceedings,Arts and Humanities
+W4387640998,application of AI,13076,2023,SocArXiv (OSF Preprints),Arts and Humanities
+W4392286352,"use of large language 
+models",23429,2024,Digital Scholarship in the Humanities,Arts and Humanities
+W4392366015,use of AI,10648,2024,Current Swedish Archaeology,Arts and Humanities
+W4399472435,"application of 
+AI",815,2024,The Proceedings of the International Conference on Advanced Research in Teaching and Education,Arts and Humanities
+W4399472435,use of AI,6538,2024,The Proceedings of the International Conference on Advanced Research in Teaching and Education,Arts and Humanities
+W4399472435,use of AI,30648,2024,The Proceedings of the International Conference on Advanced Research in Teaching and Education,Arts and Humanities
+W4399472435,use of AI,31303,2024,The Proceedings of the International Conference on Advanced Research in Teaching and Education,Arts and Humanities
+W4399472435,"use of 
+AI",32799,2024,The Proceedings of the International Conference on Advanced Research in Teaching and Education,Arts and Humanities
+W4402821732,application of LLM,55962,2024,Journal of Data Mining & Digital Humanities,Arts and Humanities
+W4403609067,use of AI,5308,2024,International Conference on Computational Linguistics and Intelligent Systems (COLINS),Arts and Humanities
+W4403609067,use of AI,27978,2024,International Conference on Computational Linguistics and Intelligent Systems (COLINS),Arts and Humanities
+W4403609067,use of AI,28183,2024,International Conference on Computational Linguistics and Intelligent Systems (COLINS),Arts and Humanities
+W4403609067,use of AI,41626,2024,International Conference on Computational Linguistics and Intelligent Systems (COLINS),Arts and Humanities
+W4404821975,integration of AI,2653,2024,,Arts and Humanities
+W4404835458,Use of Large Language Models,42782,2024,Digital Studies in Language and Literature,Arts and Humanities
+W4405416323,application of AI,10432,2024,,Arts and Humanities
+W4405416323,integration of AI,15068,2024,,Arts and Humanities
+W4405416323,integration of AI,31837,2024,,Arts and Humanities
+W4405416323,integration of AI,34412,2024,,Arts and Humanities
+W4405526782,use of generative AI,10060,2024,De Gruyter eBooks,Arts and Humanities
+W4405543741,integration of AI,48244,2024,Peter Lang eBooks,Arts and Humanities
+W4405543741,use of AI,55963,2024,Peter Lang eBooks,Arts and Humanities
+W4405543741,application of AI,170007,2024,Peter Lang eBooks,Arts and Humanities
+W4405543741,application of AI,170390,2024,Peter Lang eBooks,Arts and Humanities
+W4405543741,use of AI,411937,2024,Peter Lang eBooks,Arts and Humanities
+W4407342452,use of LLMs,4332,2025,Peer Community In Archaeology,Arts and Humanities
+W4407342452,use of AI,9059,2025,Peer Community In Archaeology,Arts and Humanities
+W4407759214,use of Large Language Models,9220,2025,arXiv,Arts and Humanities
 W4408071865,"use of
 LLMs",9244,2025,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
 W4408071865,use of LLMs,11343,2025,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
-W4408502978,use of AI,3178,2025,Journal of Extreme Anthropology,Arts and Humanities
-W4408502978,use of AI,49003,2025,Journal of Extreme Anthropology,Arts and Humanities
-W4408502978,use of AI,51396,2025,Journal of Extreme Anthropology,Arts and Humanities
-W4409894568,use of AI,18837,2025,Matlit Revista do Programa de Doutoramento em Materialidades da Literatura,Arts and Humanities
-W4409904262,integration of AI,1059,2025,International Journal of Scientific Research and Modern Technology.,Arts and Humanities
-W4409904262,integration of AI,8383,2025,International Journal of Scientific Research and Modern Technology.,Arts and Humanities
-W4409904262,integration of AI,10778,2025,International Journal of Scientific Research and Modern Technology.,Arts and Humanities
-W4409904262,integration of AI,10948,2025,International Journal of Scientific Research and Modern Technology.,Arts and Humanities
-W4409904262,adoption of AI,12523,2025,International Journal of Scientific Research and Modern Technology.,Arts and Humanities
+W4409275666,application of ChatGPT,8677,2025,Journal of Cultural and Religious Studies,Arts and Humanities
+W4409918632,deployment of AI,28146,2025,,Arts and Humanities
+W4409919870,use of AI,36737,2025,,Arts and Humanities
 W4410163163,"application 
 of AI",9524,2025,The Project Repository Journal,Arts and Humanities
-W4411573409,integration of Generative AI,4173,2025,Constructionism Conference Proceedings,Arts and Humanities
-W4411784435,adoption of AI,11119,2025,,Arts and Humanities
-W4411784435,Use of AI,13701,2025,,Arts and Humanities
+W4410730477,use of LLMs,3087,2025,KWI-Blog,Arts and Humanities
+W4410842900,application of AI,3787,2025,Digital Scholarship in the Humanities,Arts and Humanities
+W4410861673,application of AI,11394,2024,Tabanque,Arts and Humanities
+W4410861673,application of AI,14825,2024,Tabanque,Arts and Humanities
+W4410861673,application of AI,18083,2024,Tabanque,Arts and Humanities
+W4410861673,use of AI,18244,2024,Tabanque,Arts and Humanities
+W4410861673,use of AI,33121,2024,Tabanque,Arts and Humanities
+W4411607546,use of AI,1165,2025,,Arts and Humanities
+W4411607546,integration of AI,1905,2025,,Arts and Humanities
+W4411607546,"integration 
+of AI",3165,2025,,Arts and Humanities
+W4411607546,integration of AI,6044,2025,,Arts and Humanities
+W4411607546,"integration of 
+AI",11813,2025,,Arts and Humanities
 W4412209438,use of AI,18497,2025,,Arts and Humanities
 W4412209438,application of AI,134861,2025,,Arts and Humanities
 W4412209438,use of AI,135888,2025,,Arts and Humanities
@@ -138,91 +657,671 @@ W4412209438,use of generative AI,670205,2025,,Arts and Humanities
 W4412209438,use of AI,766475,2025,,Arts and Humanities
 W4412209438,use of AI,829357,2025,,Arts and Humanities
 W4412209438,use of AI,829746,2025,,Arts and Humanities
-W4414244449,use of AI,14408,2025,Information Technology and Libraries,Arts and Humanities
-W4414572977,use of AI,18223,2025,International Journal For Multidisciplinary Research,Arts and Humanities
-W4414572977,use of AI,19297,2025,International Journal For Multidisciplinary Research,Arts and Humanities
-W4414572977,use of AI,20624,2025,International Journal For Multidisciplinary Research,Arts and Humanities
-W4414588110,use of AI,3595,2025,ArXiv.org,Arts and Humanities
-W4414588110,use of AI,10243,2025,ArXiv.org,Arts and Humanities
-W4414588110,integration of AI,10540,2025,ArXiv.org,Arts and Humanities
-W4414894439,integration of LLMs,2230,2025,ArXiv.org,Arts and Humanities
-W4414894439,use of LLMs,2362,2025,ArXiv.org,Arts and Humanities
-W4414903054,use of AI,27784,2025,Lex localis - Journal of Local Self-Government,Arts and Humanities
-W4415144040,use of LLMs,62985,2025,Digital Society,Arts and Humanities
-W4415152979,use of AI,5597,2025,Journal of Data Mining & Digital Humanities,Arts and Humanities
-W4415152979,use of LLMs,5680,2025,Journal of Data Mining & Digital Humanities,Arts and Humanities
-W4415152979,use of AI,6090,2025,Journal of Data Mining & Digital Humanities,Arts and Humanities
-W4415421466,use of AI,67,2025,Annals of Computer Science and Information Systems,Arts and Humanities
-W4416036523,"use
-of LLMs",747,2025,,Arts and Humanities
-W4416036523,use of LLMs,34637,2025,,Arts and Humanities
-W4416051479,use of AI,27623,2025,Yearbook of Translational Hermeneutics,Arts and Humanities
-W4416189474,use of LLM,381,2025,arXiv (Cornell University),Arts and Humanities
-W4416264796,use of AI,6396,2025,,Arts and Humanities
-W4416264796,use of AI,7223,2025,,Arts and Humanities
+W4412504999,use of AI,2119,2025,Journal of Humanities Arts and Social Science,Arts and Humanities
+W4412548294,application of AI,6944,2025,International Journal of Advanced Academic Studies,Arts and Humanities
+W4412569294,use of AI,670,2025,,Arts and Humanities
+W4412569294,use of AI,83860,2025,,Arts and Humanities
+W4412569294,use of AI,84608,2025,,Arts and Humanities
+W4413480177,"use of 
+AI",22842,2025,"The Paris Conference on Education, official conference proceedings",Arts and Humanities
+W4415161436,integration of AI,211,2025,ATLA Summary of Proceedings,Arts and Humanities
+W4415161436,use of AI,11285,2025,ATLA Summary of Proceedings,Arts and Humanities
+W4415161436,use of ChatGPT,13117,2025,ATLA Summary of Proceedings,Arts and Humanities
+W4415161436,use of AI,16296,2025,ATLA Summary of Proceedings,Arts and Humanities
+W4415161436,"use of 
+AI",20406,2025,ATLA Summary of Proceedings,Arts and Humanities
+W4415403534,use of ChatGPT,6381,2025,Umanistica Digitale,Arts and Humanities
+W4415403534,use of ChatGPT,14785,2025,Umanistica Digitale,Arts and Humanities
+W4415504759,use of AI,28287,2025,International Journal of Humanities and Arts Computing,Arts and Humanities
 W4416264814,application of large language models,4599,2025,,Arts and Humanities
-W4416285046,adoption of AI,39320,2025,ArXiv.org,Arts and Humanities
-W4416285046,integration of AI,48901,2025,ArXiv.org,Arts and Humanities
-W4416341044,use of generative AI,3339,2025,Journal of Library Outreach and Engagement,Arts and Humanities
-W4416341044,use of AI,7609,2025,Journal of Library Outreach and Engagement,Arts and Humanities
-W4416341044,use of AI,8107,2025,Journal of Library Outreach and Engagement,Arts and Humanities
-W4416341044,use of AI,9140,2025,Journal of Library Outreach and Engagement,Arts and Humanities
-W4417070794,use of AI,16444,2025,ArXiv.org,Arts and Humanities
-W4417070794,use of AI,46118,2025,ArXiv.org,Arts and Humanities
-W4417070794,use of AI,48110,2025,ArXiv.org,Arts and Humanities
-W4417070794,use of AI,48497,2025,ArXiv.org,Arts and Humanities
-W4417070794,"application of
-AI",50899,2025,ArXiv.org,Arts and Humanities
-W4417209547,use of LLMs,11668,2025,ArXiv.org,Arts and Humanities
-W4417305956,use of AI,48436,2025,World Journal of Arts Education and Literature,Arts and Humanities
-W4417320664,application of AI,19921,2025,,Arts and Humanities
-W4417320664,use of AI,24169,2025,,Arts and Humanities
-W4417320693,application of AI,21720,2025,,Arts and Humanities
-W4417320696,use of AI,3766,2025,,Arts and Humanities
-W4417340438,integration of AI,9361,2025,Analele Universității de Vest Seria Științe Filologice,Arts and Humanities
-W4417361220,use of AI,2546,2025,Swiss Papers in English Language and Literature,Arts and Humanities
-W4417361220,integration of AI,4352,2025,Swiss Papers in English Language and Literature,Arts and Humanities
-W4417361220,use of AI,11902,2025,Swiss Papers in English Language and Literature,Arts and Humanities
-W4417361220,use of AI,13060,2025,Swiss Papers in English Language and Literature,Arts and Humanities
-W4417361220,use of AI,14110,2025,Swiss Papers in English Language and Literature,Arts and Humanities
-W4417361220,use of AI,36399,2025,Swiss Papers in English Language and Literature,Arts and Humanities
-W7111736513,use of LLMs,38382,2025,KTH Publication Database DiVA (KTH Royal Institute of Technology),Arts and Humanities
-W7111736513,deployment of LLMs,58954,2025,KTH Publication Database DiVA (KTH Royal Institute of Technology),Arts and Humanities
+W4416844420,use of ChatGPT,1099,2025,Theory and Practice in Language Studies,Arts and Humanities
+W4416844420,adoption of large language models,4942,2025,Theory and Practice in Language Studies,Arts and Humanities
+W4416844420,use of ChatGPT,5608,2025,Theory and Practice in Language Studies,Arts and Humanities
+W4416844420,use of ChatGPT,8356,2025,Theory and Practice in Language Studies,Arts and Humanities
+W4416844420,integration of AI,16552,2025,Theory and Practice in Language Studies,Arts and Humanities
+W4416855487,integration of LLM,4846,2025,arXiv,Arts and Humanities
+W4417128919,integration of large language models,32663,2025,Studia Methodologica,Arts and Humanities
+W4417128919,integration of large language models,39432,2025,Studia Methodologica,Arts and Humanities
+W4417209547,use of LLMs,11668,2025,arXiv,Arts and Humanities
+W4417266143,Use of AI,43673,2025,Transactions on Artificial Intelligence,Arts and Humanities
+W4417320664,application of AI,19921,2025,Springer eBooks,Arts and Humanities
+W4417320664,use of AI,24169,2025,Springer eBooks,Arts and Humanities
+W7108249042,application of large language models,803,2025,Kalbotyra,Arts and Humanities
+W7112050538,use of AI,6975,2024,Archeologia e Calcolatori,Arts and Humanities
+W7112462174,Use of Generative AI,21142,2025,CEUR Workshop Proceedings,Arts and Humanities
 W7112481207,use of AI,2130,2025,Digital Access to Scholarship at Harvard (DASH) (Harvard University),Arts and Humanities
-W7112796553,"use of large language 
-models",29234,2025,CINECA IRIS Institutial research information system (University of Pisa),Arts and Humanities
+W7115593993,integration of AI,3067,2025,UCL Discovery (University College London),Arts and Humanities
+W7115593993,use of AI,4655,2025,UCL Discovery (University College London),Arts and Humanities
+W7116895264,use of AI,3940,2025,Journal of Cultural Analysis and Social Change,Arts and Humanities
 W7117212651,use of AI,8930,2025,DSpace repository (University of Tartu),Arts and Humanities
 W7117212651,use of AI,9069,2025,DSpace repository (University of Tartu),Arts and Humanities
 W7117212651,use of AI,11545,2025,DSpace repository (University of Tartu),Arts and Humanities
 W7117212651,use of AI,14658,2025,DSpace repository (University of Tartu),Arts and Humanities
-W7117693208,use of generative AI,12975,2025,ShodhKosh Journal of Visual and Performing Arts,Arts and Humanities
-W7117693208,use of AI,14011,2025,ShodhKosh Journal of Visual and Performing Arts,Arts and Humanities
-W7117693208,integration of AI,21679,2025,ShodhKosh Journal of Visual and Performing Arts,Arts and Humanities
-W7117693208,application of generative AI,29262,2025,ShodhKosh Journal of Visual and Performing Arts,Arts and Humanities
-W7117693208,adoption of AI,31074,2025,ShodhKosh Journal of Visual and Performing Arts,Arts and Humanities
-W7117717116,application of AI,42584,2025,Education insights.,Arts and Humanities
-W7128547360,use of AI,31188,2025,Translation and Foreign Language Learning,Arts and Humanities
-W7130842758,use of ChatGPT,17756,2025,,Arts and Humanities
-W7131745605,"application of 
-AI",7186,2025,Apollo (University of Cambridge),Arts and Humanities
-W7131745605,application of LLMs,11713,2025,Apollo (University of Cambridge),Arts and Humanities
-W7131745605,integration of AI,33322,2025,Apollo (University of Cambridge),Arts and Humanities
-W7131745605,application of AI,36053,2025,Apollo (University of Cambridge),Arts and Humanities
-W7131745605,adoption of AI,38860,2025,Apollo (University of Cambridge),Arts and Humanities
-W7131745605,use of AI,39145,2025,Apollo (University of Cambridge),Arts and Humanities
-W7131745605,use of AI,57903,2025,Apollo (University of Cambridge),Arts and Humanities
+W7117717116,application of AI,42584,2025,Education Insights,Arts and Humanities
+W7118457712,"use of 
+AI",17829,2025,Technical Annals,Arts and Humanities
+W7118457712,application of AI,18539,2025,Technical Annals,Arts and Humanities
+W7118457712,application of AI,19223,2025,Technical Annals,Arts and Humanities
+W7123350047,use of LLMs,21949,2025,Student Research Workshop .../Proceedings of the Student Research Workshop ...,Arts and Humanities
+W7123453346,use of AI,12362,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,15443,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,integration of AI,18552,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,integration of AI,20448,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,31778,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,31874,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,37775,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,38855,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,45912,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,53872,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,integration of AI,54234,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,55997,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7123453346,use of AI,59935,2025,Scientific Papers of Silesian University of Technology Organization and Management Series,Arts and Humanities
+W7124377400,integration of AI,4834,2025,"Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",Arts and Humanities
+W7124377400,Application of AI,9432,2025,"Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",Arts and Humanities
+W7124377400,Integration of AI,10946,2025,"Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",Arts and Humanities
+W7125134239,Use of Large Language Models,70769,2026,Digital Studies in Language and Literature,Arts and Humanities
+W7125354514,use of AI,152981,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125354514,use of AI,211384,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125354514,adoption of AI,512819,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125354514,adoption of AI,540265,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125354514,adoption of AI,541133,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125354514,integration of AI,552973,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125354514,use of AI,714311,2025,Open Humanities Press eBooks,Arts and Humanities
+W7125411309,application of AI,6006,2026,International Journal For Multidisciplinary Research,Arts and Humanities
+W7126219087,use of AI,1567,2026,UCL Discovery (University College London),Arts and Humanities
+W7126219087,use of Generative AI,3798,2026,UCL Discovery (University College London),Arts and Humanities
+W7127853283,use of LLMs,19339,2025,Infoscience (Ecole Polytechnique Fédérale de Lausanne),Arts and Humanities
+W7127853283,use of LLMs,40117,2025,Infoscience (Ecole Polytechnique Fédérale de Lausanne),Arts and Humanities
+W7127910045,use of generative AI,19245,2026,Journal of Arts Humanities and Linguistics,Arts and Humanities
+W7127910045,integration of AI,22669,2026,Journal of Arts Humanities and Linguistics,Arts and Humanities
+W7127910045,"integration 
+of AI",25258,2026,Journal of Arts Humanities and Linguistics,Arts and Humanities
+W7127910045,"application 
+of AI",30776,2026,Journal of Arts Humanities and Linguistics,Arts and Humanities
+W7128165633,"use of
+AI",11554,2026,Digital Humanities in the Nordic and Baltic Countries Publications,Arts and Humanities
+W7128513245,application of GPT,20317,2026,Revista Prâksis,Arts and Humanities
+W7128513245,application of GPT,22304,2026,Revista Prâksis,Arts and Humanities
+W7128513245,integration of AI,59908,2026,Revista Prâksis,Arts and Humanities
+W7128513245,use of AI,61023,2026,Revista Prâksis,Arts and Humanities
+W7128543957,application of AI,4632,2025,"Research Announcements ""Heritage BG""",Arts and Humanities
+W7128547520,application of large language models,5424,2026,Communications in Humanities Research,Arts and Humanities
+W7128576077,"use of generative 
+AI",1655,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7128576077,use of generative AI,8526,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7128576077,"use 
+of generative AI",15557,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7128576077,use of generative AI,27158,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7128576077,use of AI,38304,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7128576077,use of generative AI,39944,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7128912481,integration of AI,9495,2026,Architecture Image Studies,Arts and Humanities
+W7128912481,use of AI,9904,2026,Architecture Image Studies,Arts and Humanities
+W7128912481,application of AI,10104,2026,Architecture Image Studies,Arts and Humanities
+W7128912481,use of AI,10217,2026,Architecture Image Studies,Arts and Humanities
+W7130689496,"use of
+AI",122834,2026,,Arts and Humanities
+W7130689496,use of AI,321981,2026,,Arts and Humanities
+W7130842758,use of ChatGPT,17756,2025,IASE Satellite Conference,Arts and Humanities
+W7131197728,use of AI,19663,2026,HAL,Arts and Humanities
+W7131197728,"deployment of
+AI",29303,2026,HAL,Arts and Humanities
+W7131197728,application of AI,49379,2026,HAL,Arts and Humanities
+W7131197728,use of AI,56473,2026,HAL,Arts and Humanities
+W7131197728,adoption of AI,64085,2026,HAL,Arts and Humanities
+W7131197728,use of AI,81456,2026,HAL,Arts and Humanities
+W7131197728,integration of AI,86193,2026,HAL,Arts and Humanities
+W7131197728,use of AI,91643,2026,HAL,Arts and Humanities
+W7131197728,use of AI,91871,2026,HAL,Arts and Humanities
+W7131197728,application of AI,98324,2026,HAL,Arts and Humanities
+W7131197728,integration of AI,109082,2026,HAL,Arts and Humanities
+W7131197728,use of AI,109531,2026,HAL,Arts and Humanities
+W7131197728,"use of
+AI",110199,2026,HAL,Arts and Humanities
+W7131197728,integration of AI,113335,2026,HAL,Arts and Humanities
+W7131197728,deployment of AI,116764,2026,HAL,Arts and Humanities
+W7131649226,use of AI,4743,2026,International Journal of Taiwan Studies,Arts and Humanities
+W7131649226,adoption of AI,7360,2026,International Journal of Taiwan Studies,Arts and Humanities
+W7131649226,use of generative AI,9839,2026,International Journal of Taiwan Studies,Arts and Humanities
+W7131821397,use of generative AI,793,2026,AI & Antiquity,Arts and Humanities
+W7131821397,Use of AI,17131,2026,AI & Antiquity,Arts and Humanities
+W7131844450,use of AI,10918,2026,Preprints.org,Arts and Humanities
+W7131844450,use of AI,11285,2026,Preprints.org,Arts and Humanities
 W7133042855,"use
 
 of
 
-AI",50528,2025,TSpace,Arts and Humanities
+AI",50528,2025,TSpace (University of Toronto),Arts and Humanities
 W7133042855,"use
 
 of
 
-AI",51129,2025,TSpace,Arts and Humanities
-W7133267413,integration of generative AI,59070,2025,ArXiv.org,Arts and Humanities
-W7154591087,use of AI,343802,2025,REAL-PhD (Hungarian Academy of Sciences),Arts and Humanities
-W7160386792,use of large language models,19574,2025,Relevant Tomorrow,Arts and Humanities
-W7160640203,use of AI,9154,2025,Journal of Education Behavior and Humanities,Arts and Humanities
-W7160640203,integration of AI,12328,2025,Journal of Education Behavior and Humanities,Arts and Humanities
+AI",51129,2025,TSpace (University of Toronto),Arts and Humanities
+W7134048916,use of AI,22312,2026,ACR North American Advances,Arts and Humanities
+W7134837084,use of AI,24720,2026,Scholedge International Journal of Multidisciplinary & Allied Studies,Arts and Humanities
+W7137857921,use of LLMs,2539,2026,IEEE Access,Arts and Humanities
+W7137857921,USE OF LLMS,26086,2026,IEEE Access,Arts and Humanities
+W7137857921,use of LLMs,26135,2026,IEEE Access,Arts and Humanities
+W7137857921,"use
+of LLMs",36348,2026,IEEE Access,Arts and Humanities
+W7137857921,application of LLMs,43660,2026,IEEE Access,Arts and Humanities
+W7137857921,use of LLMs,43800,2026,IEEE Access,Arts and Humanities
+W7138846953,use of generative AI,5266,2026,Global E-Journal of Social Scientific Research,Arts and Humanities
+W7138846953,integration of generative AI,6412,2026,Global E-Journal of Social Scientific Research,Arts and Humanities
+W7138846953,use of generative AI,7559,2026,Global E-Journal of Social Scientific Research,Arts and Humanities
+W7139926604,"use of
+AI",70444,2026,Digital humanities quarterly,Arts and Humanities
+W7140045427,Use of AI,191,2026,International Journal of Engineering Research and Science & Technology,Arts and Humanities
+W7140045427,application of AI,534,2026,International Journal of Engineering Research and Science & Technology,Arts and Humanities
+W7140045427,integration of AI,2674,2026,International Journal of Engineering Research and Science & Technology,Arts and Humanities
+W7143338451,use of AI,16381,2026,INTED proceedings,Arts and Humanities
+W7147239850,use of large language models,925,2026,Akademia Ignatianum w Krakowie: Czasopisma (Akademia Ignatianum w Krakowie),Arts and Humanities
+W7147239850,use of LLM,38260,2026,Akademia Ignatianum w Krakowie: Czasopisma (Akademia Ignatianum w Krakowie),Arts and Humanities
+W7147239850,"use of 
+Large Language Models",38353,2026,Akademia Ignatianum w Krakowie: Czasopisma (Akademia Ignatianum w Krakowie),Arts and Humanities
+W7147239850,"use of 
+LLMs",49310,2026,Akademia Ignatianum w Krakowie: Czasopisma (Akademia Ignatianum w Krakowie),Arts and Humanities
+W7147239850,"use of Large Language 
+Models",49661,2026,Akademia Ignatianum w Krakowie: Czasopisma (Akademia Ignatianum w Krakowie),Arts and Humanities
+W7147539315,Use of AI,38550,2026,Routledge eBooks,Arts and Humanities
+W7147543944,use of AI,11719,2026,Journal of Humanities and AI,Arts and Humanities
+W7147543944,use of AI,23717,2026,Journal of Humanities and AI,Arts and Humanities
+W7147543944,integration of AI,27152,2026,Journal of Humanities and AI,Arts and Humanities
+W7149508619,use of AI,2306,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7149508619,application of AI,5166,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7149508619,adoption of AI,10511,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7149508619,adoption of AI,19169,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7149508619,adoption of AI,21084,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7149508619,"adoption of 
+AI",37242,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7149508619,adoption of AI,38355,2026,International Journal of Sustainable Applied Sciences,Arts and Humanities
+W7151234291,application of AI,3811,2026,Research Hub,Arts and Humanities
+W7151234291,application of AI,5530,2026,Research Hub,Arts and Humanities
+W7151341463,application of AI,3446,2026,Research Hub,Arts and Humanities
+W7151568821,use of AI,9538,2026,Research Hub,Arts and Humanities
+W7151568821,integration of AI,11808,2026,Research Hub,Arts and Humanities
+W7154575336,use of AI,12940,2026,Collections: A Journal for Museum and Archives Professionals,Arts and Humanities
+W7155188927,use of LLMs,9543,2026,arXiv,Arts and Humanities
+W7155496059,application of AI,16635,2026,International Journal of Arts and Liberal Studies (IJALS),Arts and Humanities
+W7160060366,use of AI,20575,2026,Lex localis - Journal of Local Self-Government,Arts and Humanities
+W7160060366,adoption of AI,26640,2026,Lex localis - Journal of Local Self-Government,Arts and Humanities
+W7160060366,adoption of AI,27022,2026,Lex localis - Journal of Local Self-Government,Arts and Humanities
+W7160237141,integration of AI,2822,2026,International Journal of Research in English,Arts and Humanities
+W7160237141,integration of AI,7188,2026,International Journal of Research in English,Arts and Humanities
+W7160237141,integration of AI,12643,2026,International Journal of Research in English,Arts and Humanities
+W7160237141,use of AI,13447,2026,International Journal of Research in English,Arts and Humanities
+W7160237141,"application 
+of AI",16307,2026,International Journal of Research in English,Arts and Humanities
+W7160237141,use of AI,20131,2026,International Journal of Research in English,Arts and Humanities
+W7160237141,use of AI,25298,2026,International Journal of Research in English,Arts and Humanities
+W7160305266,application of AI,25636,2026,Discover Computing,Arts and Humanities
+W7160692840,integration of AI,6257,2026,Journal of English Linguistics,Arts and Humanities
+W7161052546,use of AI,42508,2026,Research,Arts and Humanities
+W7161590317,use of Generative AI,8041,2026,"International Journal of English Literature, Linguistics, and Social Sciences: A Multidisciplinary Journal",Arts and Humanities
+W7161946396,application of AI,5652,2026,Umanistica Digitale,Arts and Humanities
+W7162413148,application of AI,5068,2026,AMS Acta (University of Bologna),Arts and Humanities
+W7162689941,application of large language models,21853,2026,Arabian journal of science.,Arts and Humanities
+W7162942780,integration of AI,4456,2026,TEPIAN,Arts and Humanities
+W7162942780,application of AI,6121,2026,TEPIAN,Arts and Humanities
+W7162942780,integration of AI,14153,2026,TEPIAN,Arts and Humanities
+W7162942780,integration of AI,38094,2026,TEPIAN,Arts and Humanities
+W7162969677,application of AI,5148,2026,Theseus (Ammattikorkeakoulujen),Arts and Humanities
+W7163591050,integration of LLMs,962,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,Use of LLMs,20031,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,use of LLMs,132746,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,use of ChatGPT,132932,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,application of LLMs,201940,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,integration of LLMs,388859,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,integration of LLMs,391952,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,integration of LLMs,393792,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,use of generative AI,401714,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,use of LLMs,401984,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,"use
+of LLMs",408115,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,integration of LLMs,412903,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,Use of LLMs,417091,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,"Use
+of LLMs",417382,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,Use of LLMs,420313,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,Use of LLMs,424693,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,deployment of AI,437305,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,integration of AI,448269,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,integration of LLMs,449165,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163591050,use of AI,524734,2026,Lancaster EPrints (Lancaster University),Arts and Humanities
+W7163912717,use of LLMs,3653,2026,Science studies,Arts and Humanities
+W7163912717,use of LLMs,12733,2026,Science studies,Arts and Humanities
+W7164111367,integration of AI,1104,2026,Neliti,Arts and Humanities
+W7164111367,application of AI,1530,2026,Neliti,Arts and Humanities
+W7164111367,adoption of AI,4676,2026,Neliti,Arts and Humanities
+W7164111367,application of AI,5078,2026,Neliti,Arts and Humanities
+W7164111367,integration of AI,9686,2026,Neliti,Arts and Humanities
+W7164111367,deployment of AI,12519,2026,Neliti,Arts and Humanities
+W7164111367,integration of AI,16828,2026,Neliti,Arts and Humanities
+W7164111367,integration of AI,17811,2026,Neliti,Arts and Humanities
+W7164111367,integration of AI,40043,2026,Neliti,Arts and Humanities
+W7164478243,use of AI,18226,2025,International journal of applied research,Arts and Humanities
+W7164478243,use of AI,20486,2025,International journal of applied research,Arts and Humanities
+W7164478243,use of AI,29260,2025,International journal of applied research,Arts and Humanities
+W7164478243,integration of AI,30624,2025,International journal of applied research,Arts and Humanities
+W7164912374,use of Large Language Models,3247,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164912374,application of AI,13059,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164912374,use of AI,109472,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164912374,use of AI,113529,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164912374,use of LLMs,116116,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164912374,integration of AI,119657,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164912374,use of AI,121107,2026,ERA: Education and Research Archive (University of Alberta),Arts and Humanities
+W7164993729,use of AI,40346,2026,British Library Research Repository,Arts and Humanities
+W7165207217,use of AI,12419,2026,Science and Knowledge Horizons Journal,Arts and Humanities
+W7165278174,application of AI,3573,2025,Vestnik Tomskogo gosudarstvennogo universiteta,Arts and Humanities
+W7165408950,use of Large Language Models,41378,2026,Ams Acta Institutional Research Repository (University of Bologna),Arts and Humanities
+W7165617841,use of AI,1880,2026,Environment-Behaviour Proceedings Journal,Arts and Humanities
+W7166506543,integration of AI,8206,2026,International Journal for Research Trends in Social Science & Humanities,Arts and Humanities
+W7166526654,use of Large Language Models,36318,2026,Language Resources and Evaluation Conference (LREC),Arts and Humanities
+W7166550763,use of AI,17579,2026,Language Resources and Evaluation Conference (LREC),Arts and Humanities
+W7166577809,integration of Large Language Models,711,2026,Language Resources and Evaluation Conference (LREC),Arts and Humanities
+W7166577809,integration of LLM,8937,2026,Language Resources and Evaluation Conference (LREC),Arts and Humanities
+W7166667254,"use of
+LLM",27618,2026,arXiv,Arts and Humanities
+W7166848738,use of LLMs,7034,2026,Findings of the Association for Computational Linguistics: ACL (Findings of ACL),Arts and Humanities
+W7166889605,application of large language models,3195,2026,Communications in Humanities Research,Arts and Humanities
+W7166889605,application of large language models,5426,2026,Communications in Humanities Research,Arts and Humanities
+W7167417952,application of AI,3041,2026,ಅಕ್ಷರಸೂರ್ಯ (AKSHARASURYA),Arts and Humanities
+W7167786454,use of AI,1426,2026,International Journal of Research and Innovation in Applied Science,Arts and Humanities
+W7167786454,use of AI,4690,2026,International Journal of Research and Innovation in Applied Science,Arts and Humanities
+W7167786454,application of AI,21392,2026,International Journal of Research and Innovation in Applied Science,Arts and Humanities
+W7167786454,"integration 
+of AI",22285,2026,International Journal of Research and Innovation in Applied Science,Arts and Humanities
+W7167786454,deployment of AI,22828,2026,International Journal of Research and Innovation in Applied Science,Arts and Humanities
+W7168103541,use of AI,2230,2026,,Arts and Humanities
+W7168104567,use of AI,49418,2026,Multidisciplinary Science Journal,Arts and Humanities
+W7168253021,integration of AI,58043,2026,Asian Journal of Education Humanities and Social Science,Arts and Humanities
+W7168255983,use of AI,15884,2026,International Journal of Drug Delivery Technology,Arts and Humanities
+W7168255983,use of AI,20283,2026,International Journal of Drug Delivery Technology,Arts and Humanities
+W7168255983,use of AI,21987,2026,International Journal of Drug Delivery Technology,Arts and Humanities
+W7168255983,application of AI,22217,2026,International Journal of Drug Delivery Technology,Arts and Humanities
+W7169213691,use of AI,2700,2026,International Journal of Advanced Multidisciplinary Research and Studies,Arts and Humanities
+W7169213691,application of AI,4827,2026,International Journal of Advanced Multidisciplinary Research and Studies,Arts and Humanities
+W7169213691,application of AI,8905,2026,International Journal of Advanced Multidisciplinary Research and Studies,Arts and Humanities
+W7169213691,"use 
+of AI",11118,2026,International Journal of Advanced Multidisciplinary Research and Studies,Arts and Humanities
+W7169213691,application of AI,11447,2026,International Journal of Advanced Multidisciplinary Research and Studies,Arts and Humanities
+W7169728172,integration of AI,4380,2026,"Locana: Journal of Linguistics, Literature, and Language Education",Arts and Humanities
+W7169728172,use of ChatGPT,31462,2026,"Locana: Journal of Linguistics, Literature, and Language Education",Arts and Humanities
+W7169781742,deployment of AI,40364,2026,International Jornal of Noesantara Islamic Studies,Arts and Humanities
+W7170191311,application of AI,4241,2026,"The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",Arts and Humanities
+W7170191311,use of AI,33246,2026,"The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",Arts and Humanities
+W7170602960,"adoption of
+generative AI",5673,2026,Scholarly Editing,Arts and Humanities
+W7170608202,adoption of AI,11657,2026,Digital humanities quarterly,Arts and Humanities
+W7170608202,integration of AI,38963,2026,Digital humanities quarterly,Arts and Humanities
+W7170687337,use of AI,5021,2026,Digital humanities quarterly,Arts and Humanities
+W7171945120,use of ChatGPT,97182,2026,Historical Methods: A Journal of Quantitative and Interdisciplinary History,Arts and Humanities
+W7202142283,integration of AI,22384,2026,IEEE International Conference on Intelligent Reality (ICIR),Arts and Humanities
+W7202166906,Use of AI,105132,2026,Ambix,Arts and Humanities
+W7202166906,use of generative AI,105180,2026,Ambix,Arts and Humanities
+W7202277178,use of AI,2942,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,use of AI,4927,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,use of AI,8607,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,use of AI,20491,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,use of AI,22303,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,use of AI,23033,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,"use of 
+AI",23533,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202277178,use of AI,26880,2026,International Journal of Science and Research (IJSR),Arts and Humanities
+W7202373207,integration of AI,5324,2026,Academic Conferences Series,Arts and Humanities
+W7202373207,"application of
+AI",5425,2026,Academic Conferences Series,Arts and Humanities
+W7202373207,integration of AI,5983,2026,Academic Conferences Series,Arts and Humanities
+W7202373207,integration of AI,22390,2026,Academic Conferences Series,Arts and Humanities
+W7202373207,integration of AI,30982,2026,Academic Conferences Series,Arts and Humanities
+W7202373207,application of AI,36741,2026,Academic Conferences Series,Arts and Humanities
+W7202373207,"integration of
+AI",39277,2026,Academic Conferences Series,Arts and Humanities
+W7203466248,application of AI,6236,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7203466248,Integration of AI,8167,2026,Human Behavior and Emerging Technologies,Arts and Humanities
+W7203549321,integration of generative AI,31374,2026,Liberal Journal of Language & Literature Review,Arts and Humanities
+W7203597436,"use of 
+AI",5562,2026,International Journal of Novel Research and Development,Arts and Humanities
+W7203713847,use of AI,28504,2026,Aposta,Arts and Humanities
+W7203713847,use of AI,44869,2026,Aposta,Arts and Humanities
+W7203760185,Integration of AI,665,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203760185,integration of AI,4072,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203760185,adoption of AI,4527,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203760185,adoption of AI,8224,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203760185,use of AI,8884,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203760185,"deployment of 
+AI",13042,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203760185,adoption of AI,17971,2026,International Journal of Education Culture and Society,Arts and Humanities
+W7203764338,use of AI,3166,2026,ACM Collective Intelligence Conference (CI),Arts and Humanities
+W7203923642,application of AI,3842,2026,Knowledgeable Research A Multidisciplinary Journal,Arts and Humanities
+W7203923642,application of AI,17555,2026,Knowledgeable Research A Multidisciplinary Journal,Arts and Humanities
+W7204015529,Use of AI,3478,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of AI,9320,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of generative AI,74327,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of ChatGPT,75546,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of AI,76136,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of generative AI,77810,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of AI,81500,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,Use of AI,121799,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,"use of 
+Generative AI",122579,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204015529,use of AI,124230,2024,"Cork Open Research Archive (University College Cork, Ireland)",Arts and Humanities
+W7204536807,use of generative AI,2570,2026,HAL,Arts and Humanities
+W7204850439,use of AI,236406,2026,,Arts and Humanities
+W7206215942,application of generative AI,16342,2026,IIAI Letters on Informatics and Interdisciplinary Research,Arts and Humanities
+W7207807574,use of AI,6790,2026,International Journal for Research Trends and Innovation,Arts and Humanities
+W7207807574,integration of AI,18046,2026,International Journal for Research Trends and Innovation,Arts and Humanities
+W7207807574,use of AI,23075,2026,International Journal for Research Trends and Innovation,Arts and Humanities
+W7207807574,use of AI,23609,2026,International Journal for Research Trends and Innovation,Arts and Humanities
+W7207807574,"use of 
+AI",24240,2026,International Journal for Research Trends and Innovation,Arts and Humanities
+W7207807574,use of AI,28367,2026,International Journal for Research Trends and Innovation,Arts and Humanities
+W7207952637,"use
+of GPT",11878,2026,,Arts and Humanities
+W7208707007,Use of AI,87464,2026,Ambix,Arts and Humanities
+W7208797549,Use of AI,8004,2026,DSpace repository (University of Tartu),Arts and Humanities
+W7208797549,Use of AI,8137,2026,DSpace repository (University of Tartu),Arts and Humanities
+W7208797549,Use of AI,47102,2026,DSpace repository (University of Tartu),Arts and Humanities
+W7208797549,Use of AI,47140,2026,DSpace repository (University of Tartu),Arts and Humanities
+W7208809958,integration of LLM,1487,2026,ACM Conference on Hypertext and Social Media (HT),Arts and Humanities
+W7208809958,use of LLMs,5323,2026,ACM Conference on Hypertext and Social Media (HT),Arts and Humanities
+W7208810611,use of AI,10076,2026,ACM Conference on Hypertext and Social Media (HT),Arts and Humanities
+W7208810611,use of AI,10565,2026,ACM Conference on Hypertext and Social Media (HT),Arts and Humanities
+W7208810611,use of AI,28123,2026,ACM Conference on Hypertext and Social Media (HT),Arts and Humanities
+W7209522380,use of AI,7035,2025,The Keep (Eastern Illinois University),Arts and Humanities
+W7211911987,deployment of AI,54201,2026,Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna),Arts and Humanities
+W7211911987,use of AI,180580,2026,Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna),Arts and Humanities
+W7211911987,deployment of AI,299851,2026,Archivio istituzionale della ricerca (Alma Mater Studiorum Università di Bologna),Arts and Humanities
+W7212085917,use of AI,7363,2026,World Journal of Pharmaceutical Research,Arts and Humanities
+W7212085917,use of generative AI,16346,2026,World Journal of Pharmaceutical Research,Arts and Humanities
+W7212246910,use of Large Language Models,2606,2026,arXiv,Arts and Humanities
+W7212246910,use of LLMs,20281,2026,arXiv,Arts and Humanities
+W7212246910,use of LLM,66220,2026,arXiv,Arts and Humanities
+W7212246910,use of AI,76205,2026,arXiv,Arts and Humanities
+W7212246910,adoption of LLMs,76812,2026,arXiv,Arts and Humanities
+W7212246910,Integration of Generative AI,88111,2026,arXiv,Arts and Humanities
+W7212395744,use of AI,1793,2026,,Arts and Humanities
+W7213360516,use of generative AI,294205,2026,Open Book Publishers,Arts and Humanities
+W7213712534,Use of Generative AI,1183,2026,Lirias (KU Leuven),Arts and Humanities
+W7213861964,application of AI,9228,2025,,Arts and Humanities
+W7213861964,use of AI,38555,2025,,Arts and Humanities
+W7213861964,use of AI,38590,2025,,Arts and Humanities
+W7213965875,use of AI,14340,2026,Journal of Education and Learning Technology,Arts and Humanities
+W7213965875,use of AI,15613,2026,Journal of Education and Learning Technology,Arts and Humanities
+W7213965875,use of AI,36523,2026,Journal of Education and Learning Technology,Arts and Humanities
+W7213972412,use of AI,45583,2026,International Journal of English Literature and Social Sciences,Arts and Humanities
+W7214042207,adoption of AI,8496,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,use of AI,11133,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,use of AI,15551,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,use of AI,18481,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,use of AI,19245,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,use of AI,21069,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,use of Generative AI,22619,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,Adoption of AI,23805,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214042207,application of AI,30109,2026,International Journal of Languages Literature and Linguistic Research (IJLLR),Arts and Humanities
+W7214064692,integration of AI,17384,2026,European Conference on Arts & Humanities offical conference proceedings,Arts and Humanities
+W7214379635,use of AI,3713,2026,REVISTA DE HISTORIOGRAFÍA (RevHisto),Arts and Humanities
+W7214379635,use of AI,6462,2026,REVISTA DE HISTORIOGRAFÍA (RevHisto),Arts and Humanities
+W7214379635,use of generative AI,8090,2026,REVISTA DE HISTORIOGRAFÍA (RevHisto),Arts and Humanities
+W7214451657,integration of AI,17237,2026,HAL,Arts and Humanities
+W7214451657,use of AI,43893,2026,HAL,Arts and Humanities
+W7214451657,use of AI,49223,2026,HAL,Arts and Humanities
+W7214994555,integration of LLM,8676,2026,Journal of Humanities and AI,Arts and Humanities
+W7215152061,adoption of AI,7170,2026,African Journal of Emerging Issues,Arts and Humanities
+W7215152061,integration of AI,42156,2026,African Journal of Emerging Issues,Arts and Humanities
+W7216001506,"Application of 
+AI",22287,2026,Transformative Education: A Multidisciplinary Journal,Arts and Humanities
+W7216244790,application of AI,4145,2025,The study of religion and history,Arts and Humanities
+W7216244790,"integration 
+of AI",6604,2025,The study of religion and history,Arts and Humanities
+W7216244790,integration of AI,13083,2025,The study of religion and history,Arts and Humanities
+W7216244790,"integration of 
+AI",33631,2025,The study of religion and history,Arts and Humanities
+W7216244790,application of AI,35709,2025,The study of religion and history,Arts and Humanities
+W7216244790,integration of AI,37694,2025,The study of religion and history,Arts and Humanities
+W7216244790,integration of AI,37972,2025,The study of religion and history,Arts and Humanities
+W7216244790,integration of AI,43552,2025,The study of religion and history,Arts and Humanities
+W7216244790,integration of AI,44574,2025,The study of religion and history,Arts and Humanities
+W7216244790,integration of AI,71815,2025,The study of religion and history,Arts and Humanities
+W7216244790,application of AI,78371,2025,The study of religion and history,Arts and Humanities
+W7216371999,use of AI,1687,2025,FULAFIA IAC Book of Proceedings 2024,Arts and Humanities
+W7216371999,application of AI,5485,2025,FULAFIA IAC Book of Proceedings 2024,Arts and Humanities
+W7216661156,application of AI,2860,2026,Mental Enlightenment Scientific-Methodological Journal,Arts and Humanities
+W7216821201,integration of AI,1554,2026,Şırnak Üniversitesi İlahiyat Fakültesi Dergisi,Arts and Humanities
+W7216821201,use of AI,8443,2026,Şırnak Üniversitesi İlahiyat Fakültesi Dergisi,Arts and Humanities
+W7218332316,use of AI,23330,2025,Anusandhanvallari,Arts and Humanities
+W7218812461,integration of large language models,2707,2026,LingLit Journal Scientific Journal for Linguistics and Literature,Arts and Humanities
+W7218812461,integration of large language models,4645,2026,LingLit Journal Scientific Journal for Linguistics and Literature,Arts and Humanities
+W7219046000,use of AI,1640,2026,International Journal of Educational Innovations and Research,Arts and Humanities
+W7219967732,application of AI,4055,2023,Education Insights Journal,Arts and Humanities
+W7219967732,Integration of AI,6217,2023,Education Insights Journal,Arts and Humanities
+W7219967732,Integration of AI,9257,2023,Education Insights Journal,Arts and Humanities
+W7219967732,Integration of AI,21574,2023,Education Insights Journal,Arts and Humanities
+W7219967732,Integration of AI,23925,2023,Education Insights Journal,Arts and Humanities
+W7219967732,use of AI,28004,2023,Education Insights Journal,Arts and Humanities
+W7220209584,integration of AI,46786,2025,"LALICO Journal of Languages, Literature, and Communication",Arts and Humanities
+W7220281153,integration of AI,2707,2025,EduVision: Journal of Innovations in Pedagogy and Educational Advancements,Arts and Humanities
+W7220281153,integration of AI,6858,2025,EduVision: Journal of Innovations in Pedagogy and Educational Advancements,Arts and Humanities
+W7220469460,use of AI,4188,2025,Cuestiones de Fisioterapia,Arts and Humanities
+W7220469460,use of AI,4843,2025,Cuestiones de Fisioterapia,Arts and Humanities
+W7220469460,use of AI,8099,2025,Cuestiones de Fisioterapia,Arts and Humanities
+W7220564617,use of generative AI,433831,2026,,Arts and Humanities
+W7220846737,USE OF AI,11853,2026,Journal of Open Humanities Data,Arts and Humanities
+W7220947164,integration of AI,3607,2026,Acta Innovations,Arts and Humanities
+W7220947164,integration of AI,9221,2026,Acta Innovations,Arts and Humanities
+W7220947164,application of AI,35013,2026,Acta Innovations,Arts and Humanities
+W7220947164,use of AI,41630,2026,Acta Innovations,Arts and Humanities
+W7220947164,"application 
+of AI",41984,2026,Acta Innovations,Arts and Humanities
+W7221158195,use of AI,2425,2026,ShodhAI: Journal of Artificial Intelligence,Arts and Humanities
+W7221158195,application of AI,30038,2026,ShodhAI: Journal of Artificial Intelligence,Arts and Humanities
+W7221158195,use of AI,33065,2026,ShodhAI: Journal of Artificial Intelligence,Arts and Humanities
+W7221342904,use of generative AI,94,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of AI,3320,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of generative AI,4706,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of AI,11988,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,integration of AI,12744,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of AI,13586,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,adoption of AI,14996,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of AI,16445,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of AI,16646,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of LLMs,18909,2026,The journal of classics teaching,Arts and Humanities
+W7221342904,use of LLMs,20416,2026,The journal of classics teaching,Arts and Humanities
+W7221555925,use of AI,8166,2026,Journal of TECHNOLOGY STUDIES,Arts and Humanities
+W7221560274,use of AI,12342,2026,ACM/IEEE Joint Conference on Digital Libraries,Arts and Humanities
+W7221752858,use of AI,65747,2026,PHASELIS,Arts and Humanities
+W7222376687,use of AI,1127,2026,CyberLeninK (CyberLeninka),Arts and Humanities
+W7222376687,use of AI,13433,2026,CyberLeninK (CyberLeninka),Arts and Humanities
+W7222425270,use of AI,1330,2026,Digital humanities quarterly,Arts and Humanities
+W7222425270,use of AI,1842,2026,Digital humanities quarterly,Arts and Humanities
+W7222425270,use of AI,4170,2026,Digital humanities quarterly,Arts and Humanities
+W7222425270,integration of AI,52961,2026,Digital humanities quarterly,Arts and Humanities
+W7222570139,"use of 
+AI",26214,2026,Dialogue Social Science Review (DSSR),Arts and Humanities
+W7222611441,use of GPT,238579,2026,,Arts and Humanities
+W7222611441,use of GPT,368016,2026,,Arts and Humanities
+W7222611441,use of GPT,432315,2026,,Arts and Humanities
+W7222895836,integration of AI,746,2026,Transformative Education: A Multidisciplinary Journal,Arts and Humanities
+W7222895836,adoption of AI,4096,2026,Transformative Education: A Multidisciplinary Journal,Arts and Humanities
+W7222955781,use of AI,761,2026,The journal of classics teaching,Arts and Humanities
+W7222955781,integration of AI,6698,2026,The journal of classics teaching,Arts and Humanities
+W7222955781,adoption of AI,8752,2026,The journal of classics teaching,Arts and Humanities
+W7222955781,adoption of AI,9702,2026,The journal of classics teaching,Arts and Humanities
+W7222955781,use of AI,15392,2026,The journal of classics teaching,Arts and Humanities
+W7222955781,"use of
+LLMs",46910,2026,The journal of classics teaching,Arts and Humanities
+W7222957401,use of AI,8929,2026,Journal of Literature and Linguistics Studies,Arts and Humanities
+W7223195476,use of AI,21975,2026,The Journal of International Scientific Researches,Arts and Humanities
+W7223244107,Use of AI,10386,2026,STUDIA QUR'ANICA: International Journal of Qur'anic Civilization studies,Arts and Humanities
+W7223464206,application of large language models,4528,2026,,Arts and Humanities
+W7223867738,use of generative AI,33015,2026,Journal of Open Humanities Data,Arts and Humanities
+W7224113968,use of Large Language Models,5751,2026,Music Theory Spectrum,Arts and Humanities
+W7224875828,use of AI,186280,2026,Lirias,Arts and Humanities
+W7224875828,application of AI,192624,2026,Lirias,Arts and Humanities
+W7224875828,use of AI,193584,2026,Lirias,Arts and Humanities
+W7224875828,integration of AI,218219,2026,Lirias,Arts and Humanities
+W7224904078,integration of AI,3791,2026,Aethel Research Digest Juncture: An International Journal,Arts and Humanities
+W7224904078,integration of Generative AI,7960,2026,Aethel Research Digest Juncture: An International Journal,Arts and Humanities
+W7224933797,application of large language models,1192,2026,Computer and Decision Making: An International Journal,Arts and Humanities
+W7224933797,use of AI,52796,2026,Computer and Decision Making: An International Journal,Arts and Humanities
+W7224990343,use of AI,6157,2026,Computer and Decision Making: An International Journal,Arts and Humanities
+W7224990343,integration of AI,29608,2026,Computer and Decision Making: An International Journal,Arts and Humanities
+W7225047721,use of AI,22988,2026,مجلة التمكين الاجتماعي,Arts and Humanities
+W7225049632,Use of AI,22317,2026,Digital Medievalist,Arts and Humanities
+W7225273371,application of AI,9705,2026,Routledge eBooks,Arts and Humanities
+W7225288457,use of generative AI,75435,2026,UEF eRepo (University of Eastern Finland),Arts and Humanities
+W7225288457,use of generative AI,93703,2026,UEF eRepo (University of Eastern Finland),Arts and Humanities
+W7225375840,use of AI,6835,2026,Al-Asr International Research Journal of Islamic Studies,Arts and Humanities
+W7225375840,use of AI,8244,2026,Al-Asr International Research Journal of Islamic Studies,Arts and Humanities
+W7225375840,use of AI,23577,2026,Al-Asr International Research Journal of Islamic Studies,Arts and Humanities
+W7225397290,application of AI,16680,2026,Advances in Sciences and Humanities,Arts and Humanities
+W7225397290,application of AI,18695,2026,Advances in Sciences and Humanities,Arts and Humanities
+W7225397290,integration of AI,19698,2026,Advances in Sciences and Humanities,Arts and Humanities
+W7225397290,use of AI,31038,2026,Advances in Sciences and Humanities,Arts and Humanities
+W7225397290,application of AI,51942,2026,Advances in Sciences and Humanities,Arts and Humanities
+W7225397290,integration of AI,57305,2026,Advances in Sciences and Humanities,Arts and Humanities
+W7225418446,integration of large language models,2005,2026,Humanities and Social Sciences Communications,Arts and Humanities
+W7225766754,integration of AI,1287,2026,International Journal of Advance Scientific Research,Arts and Humanities
+W7225766754,use of AI,69508,2026,International Journal of Advance Scientific Research,Arts and Humanities
+W7225905977,Use of Generative AI,97489,2026,Qeios,Arts and Humanities
+W7233030520,application of AI,43278,2026,,Arts and Humanities
+W7233224802,Use of AI,18975,2026,,Arts and Humanities
+W7233551578,use of AI,5254,2026,Archeologia e Calcolatori,Arts and Humanities
+W7233551578,use of AI,10043,2026,Archeologia e Calcolatori,Arts and Humanities
+W7233571116,integration of LLMs,24599,2026,Digital Scholarship in the Humanities,Arts and Humanities
+W7233571116,integration of LLMs,44833,2026,Digital Scholarship in the Humanities,Arts and Humanities
+W7233571116,use of AI,61108,2026,Digital Scholarship in the Humanities,Arts and Humanities
+W7234216392,use of LLMs,62584,2026,Acta Historica Tallinnensia,Arts and Humanities
+W7234387103,use of generative AI,52637,2026,Acta Historica Tallinnensia,Arts and Humanities
+W7234902499,Use of Generative AI,48719,2026,Publications,Arts and Humanities
+W7236149059,deployment of large language models,42977,2026,Humanities and Social Sciences Communications,Arts and Humanities
+W7236149059,deployment of LLMs,55419,2026,Humanities and Social Sciences Communications,Arts and Humanities
+W7236418115,use of AI,36070,2026,Open Repository of the University of Porto (University of Porto),Arts and Humanities
+W7236545150,integration of AI,827,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7236545150,adoption of AI,11438,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7236545150,use of AI,17861,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7236545150,"use of Generative
+AI",33408,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7236994495,integration of LLMs,79043,2026,npj Heritage Science,Arts and Humanities
+W7237275476,"application
+of LLM",1911,2026,,Arts and Humanities
+W7238882981,integration of AI,3674,2026,Suhuf,Arts and Humanities
+W7238882981,integration of AI,43418,2026,Suhuf,Arts and Humanities
+W7238895362,integration of AI,1230,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7238895362,use of AI,11179,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7238895362,use of AI,24170,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7238895362,integration of AI,32545,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7238895362,use of AI,35108,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7238895362,use of AI,41626,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7238895362,use of AI,46384,2026,The Review of Contemporary Scientific and Academic Studies,Arts and Humanities
+W7239249781,Use of AI,28661,2025,NVA (Nasjonalt vitenarkiv),Arts and Humanities
+W7239249781,use of AI,57593,2025,NVA (Nasjonalt vitenarkiv),Arts and Humanities
+W7239249781,integration of AI,94364,2025,NVA (Nasjonalt vitenarkiv),Arts and Humanities
+W7239487171,use of AI,5670,2024,CEUR Workshop Proceedings,Arts and Humanities
+W7239492265,use of AI,22869,2025,CEUR Workshop Proceedings,Arts and Humanities
+W7239492265,use of AI,23623,2025,CEUR Workshop Proceedings,Arts and Humanities
+W7239492265,use of AI,25768,2025,CEUR Workshop Proceedings,Arts and Humanities
+W7239513436,use of LLM,3195,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7239558555,"use of Large Language
+Models",8737,2024,CEUR Workshop Proceedings,Arts and Humanities
+W7239586333,use of large language models,8770,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7239645620,use of Large Language Models,22692,2023,CEUR Workshop Proceedings,Arts and Humanities
+W7239694919,use of AI,2100,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7239694919,use of AI,10513,2026,CEUR Workshop Proceedings,Arts and Humanities
+W7240071946,use of AI,2003,2026,The journal of classics teaching,Arts and Humanities
+W7240071946,"use
+of AI",22251,2026,The journal of classics teaching,Arts and Humanities
+W7240077363,application of AI,36111,2026,Jurnal Pendidikan Sejarah Humaniora dan Ilmu Sosial,Arts and Humanities
+W7240254377,"use of large language
+models",18874,2026,,Arts and Humanities
+W7240468379,use of LLMs,92763,2026,"White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7240468379,use of LLMs,92895,2026,"White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7240468379,use of LLMs,117104,2026,"White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7240468379,use of LLMs,581917,2026,"White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7241975346,use of AI,1134,2026,GS Publishing Services eBooks,Arts and Humanities
+W7241975346,use of AI,2581,2026,GS Publishing Services eBooks,Arts and Humanities
+W7241975346,use of AI,7701,2026,GS Publishing Services eBooks,Arts and Humanities
+W7241975346,Use of AI,8520,2026,GS Publishing Services eBooks,Arts and Humanities
+W7242016792,use of AI,46358,2026,ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice,Arts and Humanities
+W7242016792,"use of 
+AI",52475,2026,ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice,Arts and Humanities
+W7242016792,use of AI,52983,2026,ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice,Arts and Humanities
+W7242016792,use of AI,54155,2026,ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice,Arts and Humanities
+W7242016792,use of AI,57171,2026,ALAM CIPTA International Journal Of Sustainable Tropical Design & Practice,Arts and Humanities
+W7242395998,integration of AI,9390,2026,Nawasena: Interdisciplinary Journal of Islamic Studies,Arts and Humanities
+W7242395998,use of AI,9581,2026,Nawasena: Interdisciplinary Journal of Islamic Studies,Arts and Humanities
+W7242395998,use of AI,9829,2026,Nawasena: Interdisciplinary Journal of Islamic Studies,Arts and Humanities
+W7242395998,use of AI,48038,2026,Nawasena: Interdisciplinary Journal of Islamic Studies,Arts and Humanities
+W7242395998,use of generative AI,54421,2026,Nawasena: Interdisciplinary Journal of Islamic Studies,Arts and Humanities
+W7242441177,use of LLMs,6545,2026,Discover Data,Arts and Humanities
+W7242441177,"adoption of 
+Large Language Models",33198,2026,Discover Data,Arts and Humanities
+W7242576724,"use 
+of AI",73564,2026,,Arts and Humanities
+W7242591009,application of AI,9693,2026,Holocaust and Genocide Studies,Arts and Humanities
+W7242651616,use of LLMs,21873,2026,Computational Humanities Research,Arts and Humanities
+W7242651616,use of AI,88263,2026,Computational Humanities Research,Arts and Humanities
+W7246462220,Use of Generative AI,20071,2026,,Arts and Humanities
+W7246745652,use of large language models,47955,2026,,Arts and Humanities
+W7246745674,integration of AI,24191,2026,,Arts and Humanities
+W7246920410,use of AI,49678,2026,,Arts and Humanities
+W7246963731,Integration of AI,28377,2026,Journal of African Resilience and Advancement Research,Arts and Humanities
+W7246965146,Use of generative AI,19674,2026,,Arts and Humanities
+W7247106332,Use of AI,28090,2026,,Arts and Humanities
+W7247106332,use of AI,28130,2026,,Arts and Humanities
+W7247161070,Use of AI,49953,2026,,Arts and Humanities
+W7247203133,Use of AI,44870,2026,,Arts and Humanities
+W7247203133,use of AI,44895,2026,,Arts and Humanities
+W7247205972,use of AI,26343,2026,,Arts and Humanities
+W7247344053,integration of LLMs,227490,2025,IRIS - University of Messina,Arts and Humanities
+W7247344053,integration of LLMs,240488,2025,IRIS - University of Messina,Arts and Humanities
+W7247546437,use of AI,7041,2026,"Tapuya: Latin American Science, Technology and Society",Arts and Humanities
+W7247665202,use of AI,1457,2026,Transactions of the Royal Historical Society,Arts and Humanities
+W7247665202,use of AI,3981,2026,Transactions of the Royal Historical Society,Arts and Humanities
+W7247665202,use of AI,15492,2026,Transactions of the Royal Historical Society,Arts and Humanities
+W7247665202,use of AI,15853,2026,Transactions of the Royal Historical Society,Arts and Humanities
+W7248758760,Use of AI,44125,2026,arXiv,Arts and Humanities
+W7248873638,use of AI,5827,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7248873638,use of AI,13121,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7248873638,integration of AI,14472,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7248873638,use of AI,18789,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7248873638,use of AI,23019,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7248873638,use of AI,27214,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7248873638,use of AI,28734,2026,International Journal for Research in Applied Science and Engineering Technology,Arts and Humanities
+W7249105248,application of AI,41996,2026,Cineca Institutional Research Information System (Tor Vergata University),Arts and Humanities
+W7249380638,application of large language models,10237,2026,"Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",Arts and Humanities
+W7249667155,application of LLMs,5730,2026,"Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",Arts and Humanities
+W7249667155,use of LLMs,12603,2026,"Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",Arts and Humanities
+W7250193791,use of generative AI,433831,2026,,Arts and Humanities
+W7250266850,use of large language models,581,2026,Worldwide Journal of Creative Research and Thoughts,Arts and Humanities
+W7250266850,use of generative AI,15424,2026,Worldwide Journal of Creative Research and Thoughts,Arts and Humanities
+W7250354127,Use of AI,44502,2026,arXiv,Arts and Humanities
+W7250380844,use of generative AI,17783,2026,Journal of International Research & Multidisciplinary Innovation,Arts and Humanities
+W7250728614,use of AI,2868,2026,International Journal of History,Arts and Humanities
+W7250728614,use of AI,29711,2026,International Journal of History,Arts and Humanities
+W7250728614,use of AI,30207,2026,International Journal of History,Arts and Humanities
+W7250728614,use of AI,30749,2026,International Journal of History,Arts and Humanities
+W7250728614,use of AI,34693,2026,International Journal of History,Arts and Humanities
+W7251626743,application of AI,7552,2026,,Arts and Humanities
+W7251626743,application of AI,11866,2026,,Arts and Humanities
+W7251626743,Use of AI,18590,2026,,Arts and Humanities
+W7251626743,application of AI,21559,2026,,Arts and Humanities
+W7251626743,application of AI,47190,2026,,Arts and Humanities
+W7251626743,application of AI,54459,2026,,Arts and Humanities
+W7251626743,application of AI,61932,2026,,Arts and Humanities
+W7252574872,application of large language models,6562,2026,Suomalaisen Kirjallisuuden Seura eBooks,Arts and Humanities
+W7252574872,integration of LLMs,30496,2026,Suomalaisen Kirjallisuuden Seura eBooks,Arts and Humanities
+W7252574872,use of LLMs,667374,2026,Suomalaisen Kirjallisuuden Seura eBooks,Arts and Humanities
+W7252574872,use of LLMs,678568,2026,Suomalaisen Kirjallisuuden Seura eBooks,Arts and Humanities
+W7252574872,use of LLMs,720351,2026,Suomalaisen Kirjallisuuden Seura eBooks,Arts and Humanities
+W7252575511,adoption of LLMs,4172,2026,arXiv,Arts and Humanities
+W7252692596,use of LLMs,78135,2026,Business History,Arts and Humanities
+W7252751179,Use of AI,38786,2026,Computational Humanities Research,Arts and Humanities
+W7252855399,use of AI,116469,2026,Cambridge University Press eBooks,Arts and Humanities
+W7252855399,use of AI,178501,2026,Cambridge University Press eBooks,Arts and Humanities
+W7252968825,use of AI,1524,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7252968825,adoption of AI,6389,2026,"White Rose Research Online (University of Leeds, The University of Sheffield, University of York)",Arts and Humanities
+W7252975794,application of large language models,468227,2026,Kölner Universitäts PublikationsServer (Universität zu Köln),Arts and Humanities
+W7253018532,use of generative AI,4452,2026,HIPHIL Novum,Arts and Humanities
+W7253018532,use of LLMs,4865,2026,HIPHIL Novum,Arts and Humanities
+W7253018532,use of LLMs,5888,2026,HIPHIL Novum,Arts and Humanities
+W7253041359,use of Large Language Models,8094,2026,HIPHIL Novum,Arts and Humanities
